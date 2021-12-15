@@ -1,0 +1,15 @@
+- name: Python
+  percentage: 80
+  color: info
+
+- name: R 
+  percentage: 75
+  color: success
+  
+- name: JavaScript
+  percentage: 70
+  color: success
+  
+- name: Java, HTML, CSS
+  percentage: 50
+  color: success

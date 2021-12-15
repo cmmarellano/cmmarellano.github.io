@@ -1,0 +1,23 @@
+- name: ArcGIS/Pro/Online , QGIS
+  percentage: 95
+  color: danger
+
+- name: ENVI , SNAP
+  percentage: 90
+  color:
+  
+- name: Google Earth Engine
+  percentage: 70
+  color:
+  
+- name: Agisoft , Pix4d
+  percentage: 60
+  color: secondary
+
+- name: AutoCAD Civil 3D , SketchUp
+  percentage: 60
+  color: secondary
+  
+- name: Tableau
+  percentage: 60
+  color: secondary
