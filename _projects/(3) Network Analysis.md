@@ -1,7 +1,7 @@
 ---
 name: Network Analysis
 tools: [ArcGIS Pro, ArcGIS Online]
-image: https://desktop.arcgis.com/en/arcmap/latest/extensions/network-analyst/GUID-1D641328-ED1D-4D29-B66F-4434AF4A4166-web.png
+image: https://www.wigeogis.com/homepage/hp16/images/versorgungsbaum_st_6118_lg.jpg
 description: Analyzing the connectivity on the map
 external_url:
 ---
