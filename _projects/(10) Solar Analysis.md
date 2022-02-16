@@ -1,9 +1,9 @@
 ---
-name: Solar Analysis: Solar Smart City
+name: Solar Analysis
 tools: [ArcGISPro]
 tags: [Solar Analysis]
 image: https://www.adlinstalaciones.com/wp-content/uploads/2017/01/front_blog_img_01-1.jpg
-description: Assessing the solar energy potential through GIS - towards a more sustainable and liveable city
+description: Assessing the solar energy potential through GIS towards a more sustainable and liveable city
 external_url: 
 ---
 

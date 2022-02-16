@@ -1,11 +1,11 @@
 ---
-name: Visibility Analysis of a Wind Turbine Installation
+name: Visibility Analysis
 tools: [ArcGISPro]
-tags: [Visibility Analysis, Visual Impact, Wind]
+tags: [Visibility Analysis, Visual Impact]
 image: https://static.euronews.com/articles/stories/06/13/53/48/1440x810_cmsv2_9613e939-93d1-57aa-b91e-c3ed42c37728-6135348.jpg
-description: Assessing the visual impact of a proposed wind turbine: Case of Kolomansberg (Thalgau, Salzburg)
+description: Assessing the visual impact of a proposed wind turbine
 external_url: 
----
+--- 
 
 # Visibility Analysis
 
