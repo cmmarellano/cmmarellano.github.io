@@ -6,7 +6,8 @@ image: https://cdn.mos.cms.futurecdn.net/LgUEAUwPnMqYZjewzVtuUm.gif
 description: Hurricane Analysis- Landfall Prediction using Machine Learning
 external_url: 
 ---
-
+<br>
+<br>
 # Landfall Prediction
 
 <br><br>
@@ -17,7 +18,8 @@ The overview of the steps taken is shown in Fig. 1. For the first part, data wra
 
 ![preview](https://i.imgur.com/tmkXadB.png)
 
-
+<br>
+<br>
 ### 1. Data Cleaning
 
 <br>
@@ -25,11 +27,12 @@ The revised Atlantic hurricane data (HURDAT2) is a 49105rows  x 22 cols table wh
 
 ![preview](https://i.imgur.com/q7QPjmb.png)
 
-
+<br>
 #Checking for NaN<br>
 The values -99 and -999 values were converted into NaN. Giving them a value of 0 is not very intuitive because then, the model will learn that these points or scenarios have had a value of 0 which is not really the case. 
 
-
+<br>
+<br>
 ### 2. Feature Engineering
 
 
@@ -50,9 +53,10 @@ To capture the movement and intensity of the hurricane, first, it is relevant to
 
 The formula for speed is the distance over time. The idea could be easily computed for our case, by recognizing that we have the time and location details of the hurricanes at every point in time. We can compute the distance(d) through the distance formula, and divide it by the time component per hurricane. The figure below shows my understanding of components for speed derivation.
 
+
 ![preview](https://i.imgur.com/waah9S6.png)
 
-
+<br>
 Bearing, in surveying terms, is the angle from the North-South line - can be clockwise or counter-clockwise- and indicates the direction. For this exercise, this is an important factor paired with the speed of the hurricane because it indicates the direction from point 1 to point 2 to point N on the map. With this data, we can fully define and plot the overall trajectory of the hurricane.
 
 However, this isn't very straightforward to compute because we have latitude and longitude -it will not be a simple x-y problem. The curvature of the Earth must be accounted for.
@@ -68,7 +72,7 @@ To determine the measure the strength of the linear relationship between each va
 
 ![preview](https://i.imgur.com/eBa4mya.png)
 
-
+<br>
 #Clustering <br>
 For the interest of detecting whether the hurricane will make landfall or not, the climatology of the hurricane must be investigated -i.e. the point of genesis or starting point, the sea surface temperature, the wind energy, etc. These climatology factors will determine the trajectory of hurricanes and the probability of making landfall. To overcome this, hurricanes can be clustered into groups. Parasuraman(2019) designated these 4 group categories for hurricanes on the Atlantic:
 
@@ -80,15 +84,17 @@ For the interest of detecting whether the hurricane will make landfall or not, t
 These groupings were mainly designated by the 70W deg longitudinal line and the 20N degree latitude from the equator. A simple code algorithm was developed to make a column and apply the respective grouping along all rows of the data frame.
 
 
+<br>
+<br>
 ### 3. Map Visualization
 
 <br>
 The updated dataset was visualized on ArcGIS. Figure below shows a sample map of every point of the hurricane and the assigned groupings.
 
-
+<br>
 ![preview](https://i.imgur.com/GAAiX7q.png)
 
-
+<br>
 ![preview](https://i.imgur.com/ZbjYD8L.png)
 
 
@@ -98,7 +104,8 @@ After determining which points are on land (by taking the intersection of the wo
 The main purpose of this "onLand" column is the provide the "labels" for our machine learning problem: Predicting whether the hurricane will make a landfall.
 
 
-
+<br>
+<br>
 ### 4. Applying Machine Learning
 
 <br>
@@ -112,13 +119,13 @@ The Auto model functionality was very helpful in terms of evaluating my final da
 
 ![preview](https://i.imgur.com/bIgWII0.png)
 
-
+<br>
 ![preview](https://i.imgur.com/YlVCBaI.png)
 
-
+<br>
 ![preview](https://i.imgur.com/LeBbmrX.png)
 
-
+<br>
 #Naive Bayes <br>
 Naive Bayes was employed for the prediction: to determine whether the hurricane will make a landfall or not. This model is simple and not computationally taxing to implement. This is so because the attributes (apart from the label) will be treated to be independent of any other attribute, hence leading to a simpler and faster calculation. 
 
@@ -128,7 +135,7 @@ Naive Bayes was employed for the prediction: to determine whether the hurricane 
 
 ![preview](https://i.imgur.com/laYTvJl.png)
 
-
+<br>
 The "onLand" column (1=onland; 0=on water) was used to define the labels for the classification machine learning problem.
 
 It is also important to note, that every hurricane unique rows of the dataset were retained, instead of condensing/merging into rows of only unique IDs. This is so to preserve the data for training and allow the model to learn values of speed and bearing at every point in time. As stated earlier, the computation of speed and bearing required the understanding and somewhat implementation of the distance formula, from point 1 to point 2. By doing so, we'd have a dataset that is not reliant only on the point of genesis. This makes the dataset more robust, in a way.
@@ -137,8 +144,8 @@ The data was split into 70-30 for training and validation. Naive Bayes was emplo
 
 On the results pane after classification, users can explore the classification results of the model. There were helpful summaries of the data and the capability to filter and make plots. The resulting accuracy is 99.88%, with a classification error of 0.12%, as reported in Table 2. By looking at the misclassified results, the majority of them were identified to belong to Groups 1 and 3, which were located farther from land as compared to Group 4 and 2 hurricanes. In total, there were 20 misclassified and 16,388 correctly classified examples (a total of 16,408).
 
-
-
+<br>
+<br>
 ### 5. Conclusion
 
 <br>
@@ -159,5 +166,13 @@ Some additional insights from this exercise:<br>
 3. RapidMiner was very intuitive to use because it offered a step-by-step procedure in applying the models -to either solve a prediction, clustering, or regression problems.  There were instructions and functionalities that also lead the user to understand the results. 
 
 
+<br>
+<br>
+### References
 
-
+<br>
+- https://nws.weather.gov/products/viewItem.php?selrow=383
+- https://gist.github.com/jeromer/2005586 ,
+- https://github.com/gilsalvans/WS_DataScience_SalvansTorras/blob/main/Salvans_notebook_20W856113.ipynb
+- https://github.com/simon-donike/eot_machine_learning/blob/main/hurricanes.ipynb
+https://docs.rapidminer.com/9.0/studio/auto-model/
