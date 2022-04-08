@@ -1,7 +1,7 @@
 ---
 name: Landfall Prediction
-tools: [RapidMiner]
-tags: [Machine Learning]
+tools: [RapidMiner, Machine Learning]
+tags: [Machine Learning, Hurricane]
 image: https://cdn.mos.cms.futurecdn.net/LgUEAUwPnMqYZjewzVtuUm.gif
 description: Hurricane Aanalysis- Landfall Prediction using Machine Learning
 external_url: 
@@ -9,7 +9,8 @@ external_url:
 
 # Landfall Prediction
 
-<br>The aim of this exercise is to employ data science and machine learning techniques to the Atlantic Hurricane dataset in order to answer the machine learning problem: landfall prediction. 
+<br><br>
+The aim of this exercise was to employ data science and machine learning techniques to the Atlantic Hurricane dataset in order to answer the machine learning problem: landfall prediction. 
 
 The overview of the steps taken is shown in Fig. 1. For the first part, data wrangling and feature engineering of the dataset were done in Python. For the map visualization of hurricane points on the map and to create further insights using GIS, ArcGIS was used. Finally, RapidMiner was used to test different models, and to apply a Naive Bayes classification to predict whether hurricane points would make a landfall or not.<br>
 
