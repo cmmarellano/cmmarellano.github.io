@@ -3,15 +3,15 @@
   color: danger
 
 - name: ENVI , SNAP
-  percentage: 90
-  color:
+  percentage: 95
+  color: primary
   
 - name: Google Earth Engine
-  percentage: 70
-  color:
+  percentage: 85
+  color: danger
   
 - name: Agisoft , Pix4d
-  percentage: 60
+  percentage: 75
   color: secondary
 
 - name: AutoCAD Civil 3D , SketchUp
@@ -19,5 +19,9 @@
   color: secondary
   
 - name: Tableau
-  percentage: 60
-  color: secondary
+  percentage: 80
+  color: warning
+  
+- name: eCognition
+  percentage: 80
+  color: danger
