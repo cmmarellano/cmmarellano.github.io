@@ -3,7 +3,7 @@ name: Landfall Prediction
 tools: [RapidMiner, Machine Learning]
 tags: [Machine Learning, Hurricane]
 image: https://cdn.mos.cms.futurecdn.net/LgUEAUwPnMqYZjewzVtuUm.gif
-description: Hurricane Aanalysis- Landfall Prediction using Machine Learning
+description: Hurricane Analysis- Landfall Prediction using Machine Learning
 external_url: 
 ---
 

@@ -11,5 +11,5 @@
   color: info
   
 - name: Java, HTML, CSS
-  percentage: 70
-  color: secondary
+  percentage: 75
+  color: warning

@@ -12,7 +12,7 @@
   
 - name: Agisoft , Pix4d
   percentage: 75
-  color: secondary
+  color: success
 
 - name: AutoCAD Civil 3D , SketchUp
   percentage: 60
