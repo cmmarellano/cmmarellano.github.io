@@ -4,7 +4,7 @@ tools:
 tags: [Summer School]
 image: https://i.imgur.com/L06XbkT.png
 description: ISS 2022 — Maps & Culture & Diversity —
-external_url: https://www.geoinformatics.upol.cz/en/iss
+external_url: 
 ---
 <br>
 <br>
