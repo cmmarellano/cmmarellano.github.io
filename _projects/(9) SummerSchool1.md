@@ -3,11 +3,13 @@ name: International Spring School on Visualization
 tools: 
 tags: [Summer School]
 image: https://i.imgur.com/L06XbkT.png
-description: ISS 2022 — Maps & Culture & Diversity —
+description: ISS 2022 — Maps & Culture & Diversity 
 external_url: 
 ---
 <br>
 <br>
+
+# International Spring School on Visualization 
 ![preview](https://i.imgur.com/L06XbkT.png)
 
 <br><br>
@@ -19,7 +21,10 @@ time has shaped the history and cultures on nations.
 Traditional historical and new analytical approaches to spatial thinking in various domains were discussed as these influence the mapping process.<br>
 
 ![preview](https://i.imgur.com/MLJtfRA.png)
-![preview](https://i.imgur.com/dILCJKJ.png)
+![preview](https://i.imgur.com/ATih1l0.png)
+
+## Certificate
+![preview](https://i.imgur.com/iz5zeJx.png)
 
 
 
