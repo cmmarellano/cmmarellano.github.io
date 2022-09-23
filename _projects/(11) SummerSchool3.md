@@ -1,9 +1,9 @@
 ---
-name: Winter School on Advances in Deep Learning for Multimedia signal Processing
+name: Advances in Deep Learning for Multimedia Signal Processing
 tools: 
 tags: [Summer School]
 image: https://i.imgur.com/93hpsXH.png
-description: 
+description: - IEEE Winter School
 external_url: 
 ---
 <br>
