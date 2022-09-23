@@ -3,7 +3,7 @@ name: International Spring School on Visualization
 tools: 
 tags: [Summer School]
 image: https://i.imgur.com/5eV1nDx.png
-description: ISS 2022 — Maps & Culture & Diversity 
+description: - ISS 2022 Maps & Culture & Diversity 
 external_url: 
 ---
 <br>
