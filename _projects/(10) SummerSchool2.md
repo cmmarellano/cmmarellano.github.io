@@ -3,7 +3,7 @@ name: Multi-sensor Earth observation in practice
 tools: 
 tags: [Summer School]
 image: https://i.imgur.com/RSvBpct.png
-description: GI Salzburg 2022 Summer School
+description: - GI Salzburg 2022 Summer School
 external_url: 
 ---
 <br>
@@ -53,6 +53,9 @@ All about CNN
 UAV Data collection
 The most exciting part of the summer school is the excursion to Werfenweng!
 
+
+
+![preview](https://i.imgur.com/AJTWYn0.jpg)
 ![preview](https://i.imgur.com/DbEp16M.jpg)
 _We hiked the alps!_
 <br><br>
@@ -61,6 +64,8 @@ _We hiked the alps!_
 _Me caught having a hardtime during the hike ;)_
 <br><br>
 
+
+![preview](https://i.imgur.com/jqszusH.jpg)
 ![preview](https://i.imgur.com/YWo5r1i.jpg)
 _Team UAV pilots!_
 <br><br>
@@ -69,8 +74,11 @@ _Team UAV pilots!_
 _Goofing around with the cows while waiting for the UAV data collection to finish_ 
 <br><br>
 
+![preview](https://i.imgur.com/mDHWmiZ.jpg)
+_Had a very delightful and warm meal on top of Werfenweng. Well-deserved!_
 
-
+![preview](https://i.imgur.com/uXINfUh.jpg)
+_A snapshot of everyone during the excursion_
 
 <br><br>
 #### -Day 5-
@@ -81,6 +89,9 @@ UAV processing
 <br><br>
 #### -Day 6-
 For the last day of the summer school, we presented our groupwork.
+
+![preview](https://i.imgur.com/5FICOA4.jpg)
+_Summer School Presentation in GI Salzburg_
 
 ![preview](https://i.imgur.com/RkLynMy.jpg)
 _
