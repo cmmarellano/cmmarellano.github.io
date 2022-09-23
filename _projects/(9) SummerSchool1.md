@@ -2,7 +2,7 @@
 name: International Spring School on Visualization 
 tools: 
 tags: [Summer School]
-image: https://i.imgur.com/L06XbkT.png
+image: https://i.imgur.com/5eV1nDx.png
 description: ISS 2022 — Maps & Culture & Diversity 
 external_url: 
 ---
@@ -23,7 +23,9 @@ Traditional historical and new analytical approaches to spatial thinking in vari
 ![preview](https://i.imgur.com/MLJtfRA.png)
 ![preview](https://i.imgur.com/ATih1l0.png)
 
-## Certificate
+<br>
+<br>
+### Certificate
 ![preview](https://i.imgur.com/iz5zeJx.png)
 
 
