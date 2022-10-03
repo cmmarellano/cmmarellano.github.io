@@ -8,8 +8,6 @@ external_url:
 ---
 <br>
 <br>
-
-
 # GI Salzburg 2022 Summer School
 
 
