@@ -1,5 +1,5 @@
 ---
-name: International Spring School on Visualization 
+name: International Spring School on Visualization  
 tools: 
 tags: [Summer School]
 image: https://i.imgur.com/5eV1nDx.png
@@ -8,8 +8,8 @@ external_url:
 ---
 <br>
 <br>
-
 # International Spring School on Visualization 
+
 ![preview](https://i.imgur.com/L06XbkT.png)
 
 <br><br>
@@ -18,8 +18,9 @@ Olomouc. Mainly focused on the ‘geovisualization’ theme, the presentations a
 guided practices revolved around how people’s perception of space throughout
 time has shaped the history and cultures on nations.
 
-Traditional historical and new analytical approaches to spatial thinking in various domains were discussed as these influence the mapping process.<br>
-
+Traditional historical and new analytical approaches to spatial thinking in various domains were discussed as these influence the mapping process.
+<br>
+<br>
 ![preview](https://i.imgur.com/MLJtfRA.png)
 ![preview](https://i.imgur.com/ATih1l0.png)
 
