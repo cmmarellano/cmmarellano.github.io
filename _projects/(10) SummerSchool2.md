@@ -1,6 +1,6 @@
 ---
 name: Multi-sensor Earth observation in practice
-tools: 
+tools: [EO Datacubes, Radar, Deep Learning, UAV]
 tags: [Summer School]
 image: https://i.imgur.com/RSvBpct.png
 description: - GI Salzburg 2022 Summer School
