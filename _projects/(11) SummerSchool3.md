@@ -8,8 +8,6 @@ external_url:
 ---
 <br>
 <br>
-
-
 # IEEE Winter School on Advances in Deep Learning for Multimedia signal Processing
 
 
