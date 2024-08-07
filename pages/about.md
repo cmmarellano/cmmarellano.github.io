@@ -13,7 +13,7 @@ I enjoy creating maps and solving problems.<br>
 
 I started my career as an Academic Researcher upon graduation because I am inspired by the value and impact of geospatial data in the development and monitoring of our businesses, community, and environment. Specializing in Remote Sensing and Geographic Information Systems (GIS), I have worked on government-funded research projects in the Philippines and Europe for agricultural and forest applications. <br>
 
-Currently, I am co-founding the EO thermal analysis startup [Termatics](https://termatics.com) with my amazing colleagues [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). I also started working as a Researcher at Z_GIS, Üniversitat Salzburg, after completing my master's under the double-degree mobility programme *“Copernicus Master in Digital Earth”* - specializing in GeoData Science.
+Currently, I am co-founding the EO thermal analysis startup [Termatics](https://termatics.com) with my amazing colleagues [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/) - after completing our master's under the double-degree mobility programme *“Copernicus Master in Digital Earth”* - specializing in GeoData Science. In parallel, I am also a researcher at Z_GIS, Üniversitat Salzburg.
 
 I hope to further and apply my skills and competencies in the fields of EO and GI in order to turn more data into meaningful insights and actionable information.
 
