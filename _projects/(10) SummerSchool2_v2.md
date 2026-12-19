@@ -1,4 +1,5 @@
 ---
+published: false   # hidden Dec 2026, kept for reference (see revised note)
 name: Multi-sensor Earth observation in practice
 tools: [EO Datacubes, Radar, Deep Learning, UAV]
 tags: [Summer School]

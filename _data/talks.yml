@@ -1,0 +1,161 @@
+# Talks, teaching, schools and events. The page sorts by `date` and groups by year.
+#
+# Fields
+#   date:   YYYY-MM-DD start date (YYYY-MM-01 if you only know the month)
+#   end:    optional YYYY-MM-DD for multi-day items
+#   kind:   talk | poster | lecture | workshop | school | fieldwork | stay | organizing | event
+#             talk/poster             -> "Talks & presentations"
+#             lecture/workshop        -> "Teaching & lectures"
+#             fieldwork/stay          -> "Fieldwork & research stays"
+#             organizing/event        -> "Organizing & events"
+#             school                  -> "Schools & training"
+#   title:  what you presented / taught (for events: the event's name)
+#   event:  conference, course or host
+#   place:  city (or "online")
+#   url, slides, poster, video, note:  optional links
+#   check:  reminder for yourself; not shown on the site
+#
+# Source: your PURE activities (pasted Dec 2026) plus older items from the site.
+# Left out on purpose: internal project meetings (CopPhil kick-off/design/mid-term,
+# HOT kick-off, LEONA kick-off). Add them back if you want them shown.
+
+# ---------- 2026 ----------
+- date: 2026-11-26
+  kind: talk
+  title: "Young Scientists Pitch 2026"
+  event: "Young Scientists Pitch"
+  place: ""
+  check: "What did you pitch, and where? A title for the pitch would read better than the event name."
+
+- date: 2026-11-24
+  end: 2026-11-26
+  kind: event
+  title: "Disaster Resilience Days 2026"
+  event: "Contribution with V. Streifeneder and D. Hölbling"
+  place: ""
+  check: "Place, and what you contributed (booth, demo, talk?)."
+
+- date: 2026-11-16
+  end: 2026-11-20
+  kind: lecture
+  title: "Monitoring of Geomorphic Processes Using Multi-temporal Earth Observation Data"
+  event: "Guest lecture, with D. Hölbling and J. J. van Ek"
+  place: ""
+  check: "Host university / course and city."
+
+- date: 2026-10-05
+  end: 2026-10-12
+  kind: school
+  title: "International School on Drone and VR for Volcano-Tectonic Studies at Etna"
+  event: ""
+  place: "Etna, Sicily"
+  check: "Organizer?"
+
+- date: 2026-09-10
+  end: 2026-09-24
+  kind: fieldwork
+  title: "MorphEO field campaign"
+  event: "MorphEO project"
+  place: "Iceland"
+
+- date: 2026-08-04
+  end: 2026-08-08
+  kind: fieldwork
+  title: "ALP-Shore field trip & workshop"
+  event: "ALP-Shore project"
+  place: "Ötztal, Austria"
+
+- date: 2026-07-09
+  kind: talk
+  title: "Designing a Decision-Support Framework for EO-based Landslide Information"
+  event: "AGIT 2026"
+  place: "Salzburg"
+  check: "Did you present this yourself, as a talk? (PURE lists you as contributor to AGIT 2026 with the PROMETHEUS team.)"
+
+- date: 2026-06-23
+  kind: talk
+  title: "GeoMonitorAT, 1st network meeting: Large mass movements in the Alps"
+  event: "GeoMonitorAT – 1. Fachnetzwerktreffen „Große Massenbewegungen in den Alpen“"
+  place: ""
+  check: "Your talk title and city."
+
+- date: 2026-05-04
+  kind: poster
+  title: "Interpreting landslide susceptibility models using explainable machine learning"
+  event: "EGU General Assembly 2026, session NH6.10"
+  place: "Vienna"
+  url: https://doi.org/10.5194/egusphere-egu26-13408
+  check: "Exact day of the poster session."
+
+# ---------- 2025 ----------
+- date: 2025-09-12
+  kind: organizing
+  title: "LEONA mid-term meeting"
+  event: "Co-organizer, LEONA project"
+  place: "Salzburg"
+  check: "Place is a guess."
+
+- date: 2025-08-08
+  kind: organizing
+  title: "CopPhil First Contact: Bridging Space, Sustainability, and Society"
+  event: "CopPhil"
+  place: ""
+  check: "Place (Philippines?) and your role."
+
+- date: 2025-07-27
+  kind: talk
+  title: "Geography for a Sustainable World – International Students Workshop"
+  event: "Talk with D. Hölbling and E. Nafieva"
+  place: "Nanjing"
+  check: "Place is a guess (during your Nanjing stay). Your talk title?"
+
+- date: 2025-07-13
+  end: 2025-07-28
+  kind: stay
+  title: "Visiting researcher"
+  event: "Nanjing University"
+  place: "Nanjing, China"
+  check: "Host group/supervisor, if you want to name them."
+
+- date: 2025-06-23
+  kind: poster
+  title: "Building Earth Observation Capacity in the Philippines: Lessons from CopPhil"
+  event: "ESA Living Planet Symposium 2025"
+  place: "Vienna"
+  check: "Event is my guess from the dates (23–27 June 2025). Please confirm."
+
+# ---------- earlier ----------
+- date: 2023-06-01
+  kind: school
+  title: "HDCRS Summer School 2023 (High Performance and Disruptive Computing in Remote Sensing)"
+  event: "IEEE GRSS HDCRS"
+  place: ""
+  check: "Guess from your HDCRS2023 repo. Confirm you attended, plus date and place."
+
+- date: 2022-07-01
+  kind: school
+  title: "GI Salzburg Summer School: multi-sensor Earth observation in practice"
+  event: "Z_GIS, Universität Salzburg"
+  place: "Salzburg"
+  check: "Month is a guess."
+
+- date: 2022-04-01
+  kind: school
+  title: "International Spring School on Visualization: Maps, Culture & Diversity"
+  event: "Palacký University Olomouc"
+  place: "Olomouc"
+  check: "Month is a guess."
+
+- date: 2022-01-01
+  kind: school
+  title: "IEEE Winter School on Advances in Deep Learning for Multimedia Signal Processing"
+  event: "IEEE"
+  place: ""
+  check: "Year and place unknown."
+
+- date: 2019-11-14
+  kind: talk
+  title: "Multi-temporal analysis of dense and sparse forests' radar backscatter using Sentinel-1A in Google Earth Engine"
+  event: "PhilGEOS x GeoAdvances 2019"
+  place: "Manila"
+  check: "Guess: first-author paper at this conference. Did you present it?"

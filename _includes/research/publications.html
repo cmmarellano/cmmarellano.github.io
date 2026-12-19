@@ -1,0 +1,19 @@
+{%- comment -%} Year-grouped publication list from _data/publications.yml {%- endcomment -%}
+{%- assign pubs = site.data.publications | sort: "date" | reverse -%}
+{%- assign selected = pubs | where: "selected", true -%}
+<div class="worklist">
+{%- if selected.size > 0 %}
+  <h2 class="wl-section">Selected</h2>
+  <ul>
+  {%- for p in selected %}{% include research/pub-item.html p=p %}{% endfor %}
+  </ul>
+  <h2 class="wl-section">All publications</h2>
+{%- endif %}
+{%- assign by_year = pubs | group_by_exp: "p", "p.date | slice: 0, 4" -%}
+{%- for year in by_year %}
+  <h2 class="wl-year">{{ year.name }}</h2>
+  <ul>
+  {%- for p in year.items %}{% include research/pub-item.html p=p %}{% endfor %}
+  </ul>
+{%- endfor %}
+</div>

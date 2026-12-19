@@ -1,0 +1,9 @@
+{%- comment -%} Plain skills list (no levels or bars). Overrides the portfolYOU default. {%- endcomment -%}
+<div class="col-lg">
+  <h2 class="mb-3">{{ include.title }}</h2>
+  <ul class="list-unstyled">
+    {% for skill in include.source %}
+    <li class="mb-2">{{ skill.name }}</li>
+    {% endfor %}
+  </ul>
+</div>

@@ -1,4 +1,5 @@
 ---
+published: false   # hidden Dec 2026, kept for reference (see revised note)
 name: International Spring School on Visualization  
 tools: 
 tags: [Summer School]

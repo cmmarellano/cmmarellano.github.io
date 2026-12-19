@@ -1,0 +1,13 @@
+{%- comment -%} Compact project list from _data/research_projects.yml {%- endcomment -%}
+<div class="worklist">
+  <h2 class="wl-section">Projects</h2>
+  <ul>
+  {%- for pr in site.data.research_projects %}
+    <li style="margin-bottom:.5rem">
+      <span class="wl-type">{{ pr.years }}</span>
+      {% if pr.url %}<a class="wl-title" href="{{ pr.url | relative_url }}">{{ pr.name }}</a>{% else %}<span class="wl-title">{{ pr.name }}</span>{% endif %}
+      <span class="wl-meta">· {{ pr.title }}{% if pr.funder and pr.funder != "" %} ({{ pr.funder }}){% endif %}</span>
+    </li>
+  {%- endfor %}
+  </ul>
+</div>

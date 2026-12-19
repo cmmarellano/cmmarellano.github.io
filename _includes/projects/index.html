@@ -1,0 +1,50 @@
+{%- comment -%}
+  Projects page, overriding the portfolYOU default.
+  Sections come from front matter in _projects/*.md:
+    group: flagship  -> large cards, sorted by `order`
+    group: msc       -> MSc deep learning cards, sorted by `order` (section hidden while empty)
+    anything else    -> compact "Earlier work" list
+  Hide a project without deleting it: `published: false`.
+{%- endcomment -%}
+
+{%- assign flagships = site.projects | where: "group", "flagship" | sort: "order" -%}
+{%- assign msc_work  = site.projects | where: "group", "msc" | sort: "order" -%}
+
+<p class="lead mt-5 mx-3">
+  Research and applied work in AI for Earth observation: spatio-temporal deep learning,
+  thermal and radar remote sensing, and EO services for decision makers.
+</p>
+
+<h2 class="mx-3 mt-4">Current and flagship work</h2>
+<div class="card-columns m-3">
+  {% for project in flagships %}
+    {% include projects/local-card.html %}
+  {% endfor %}
+</div>
+
+{% if msc_work.size > 0 %}
+<h2 class="mx-3 mt-5">MSc deep learning work</h2>
+<div class="card-columns m-3">
+  {% for project in msc_work %}
+    {% include projects/local-card.html %}
+  {% endfor %}
+</div>
+{% endif %}
+
+<h2 class="mx-3 mt-5">Earlier work</h2>
+<p class="text-muted mx-3">Coursework and GIS projects from before my PhD.</p>
+<ul class="earlier-work mx-3">
+  {% for project in site.projects %}
+    {%- if project.group == "flagship" or project.group == "msc" -%}{%- continue -%}{%- endif -%}
+    {%- if project.external_url -%}
+      {%- assign project_url = project.external_url -%}
+    {%- else -%}
+      {%- assign project_url = project.url | relative_url -%}
+    {%- endif -%}
+    <li class="mb-2">
+      <a href="{{ project_url }}">{{ project.name }}</a>
+      {%- if project.description %} <span class="text-muted">· {{ project.description }}</span>{% endif %}
+      {%- if project.tools %} <small class="text-muted">({{ project.tools | join: ", " }})</small>{% endif %}
+    </li>
+  {% endfor %}
+</ul>

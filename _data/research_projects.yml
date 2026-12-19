@@ -1,0 +1,29 @@
+# Research projects shown at the top of the Research page (newest first, in this order).
+# Source: PURE projects (Dec 2026). `url` optional.
+- name: MorphEO
+  title: "Big Earth observation for geomorphic mapping and monitoring (my PhD project)"
+  funder: FWF
+  years: "2026–2028"
+  url: /projects/phd-morpheo
+- name: LEONA
+  title: "Landslide information from Earth observation to support humanitarian aid"
+  funder: FFG ASAP
+  years: "2024–2027"
+- name: ALP-Shore
+  title: "Controls of alpine lake shore dynamics"
+  funder: "Mobility & teaching"
+  years: "2026"
+- name: XAI-LAND
+  title: "Explainable AI-powered landslide forecasting through twinning"
+  funder: ""
+  years: "from 2027"
+  check: "Starts Feb 2027. Funder (Horizon Europe Twinning?)"
+- name: HOT
+  title: "Heat periods and surface/water temperature in Neusiedler See – Seewinkel from thermal satellite data"
+  funder: StartClim
+  years: "2024–2025"
+- name: CopPhil
+  title: "Copernicus EO service development & transfer for the Philippines"
+  funder: ESA
+  years: "2024–2025"
+  url: /projects/copphil

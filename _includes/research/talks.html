@@ -1,0 +1,31 @@
+{%- comment -%}
+  One section of _data/talks.yml, grouped by year.
+  Usage: {% include research/talks.html kinds="talk,poster" heading="Talks & presentations" %}
+{%- endcomment -%}
+{%- assign kinds = include.kinds | split: "," -%}
+{%- assign all = site.data.talks | sort: "date" | reverse -%}
+{%- assign items = "" | split: "" -%}
+{%- for t in all -%}{%- if kinds contains t.kind -%}{%- assign items = items | push: t -%}{%- endif -%}{%- endfor -%}
+{%- if items.size > 0 %}
+<h2 class="wl-section">{{ include.heading }}</h2>
+{%- assign by_year = items | group_by_exp: "t", "t.date | slice: 0, 4" -%}
+{%- for year in by_year %}
+  <h2 class="wl-year">{{ year.name }}</h2>
+  <ul>
+  {%- for t in year.items %}
+    <li>
+      <span class="wl-date">{{ t.date | date: "%b" }}</span>
+      {% if t.url %}<a class="wl-title" href="{{ t.url }}">{{ t.title }}</a>{% else %}<span class="wl-title">{{ t.title }}</span>{% endif %}
+      {%- if include.show_kind and t.kind %} <span class="wl-type">{{ t.kind }}</span>{% endif %}<br>
+      <span class="wl-date"></span><span class="wl-meta">{% if t.event and t.event != "" %}{{ t.event }}{% if t.place and t.place != "" %}, {% endif %}{% endif %}{% if t.place and t.place != "" %}{{ t.place }}{% endif %}{% if t.end %} · {{ t.date | date: "%-d %b" }}–{{ t.end | date: "%-d %b" }}{% endif %}</span>
+      <span class="wl-links">
+        {%- if t.slides %} <a href="{{ t.slides }}">slides</a>{% endif -%}
+        {%- if t.poster %} <a href="{{ t.poster }}">poster</a>{% endif -%}
+        {%- if t.video %} <a href="{{ t.video }}">video</a>{% endif -%}
+        {%- if t.note %} <a href="{{ t.note | relative_url }}">note</a>{% endif -%}
+      </span>
+    </li>
+  {%- endfor %}
+  </ul>
+{%- endfor %}
+{%- endif %}

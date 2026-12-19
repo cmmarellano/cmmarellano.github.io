@@ -1,4 +1,5 @@
 ---
+published: false   # hidden Dec 2026, kept for reference (see revised note)
 name: Advances in Deep Learning for Multimedia Signal Processing
 tools: [Deep Learning]
 tags: [Summer School]

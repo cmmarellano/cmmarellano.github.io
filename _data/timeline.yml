@@ -1,14 +1,43 @@
-- title: Co-founder, <br> Termatics
-  from: 2023
-  to: ongoing
-  description: "Earth Observation (EO) AI thermal analytics startup <a href='https://termatics.com'>Termatics</a>"
+# Newest first. Lines marked "CHECK" are guesses to confirm.
 
-- title: Research Associate, <br> Universität Salzburg<br>
+- title: PhD Researcher, <br> Universität Salzburg
+  from: 2026   # MorphEO started 1/2026; CHECK if formal PhD enrolment differs
+  to: ongoing
+  description: |
+    Doctoral research in AI for Earth Observation: spatio-temporal deep learning for monitoring geomorphic objects (landslides, lava flows) in satellite image time series.<br>
+    FWF project MorphEO, Department of Geoinformatics (Z_GIS)<br>
+    Supervisor: Dr. Daniel Hölbling
+  # CHECK supervisor / co-supervisors above
+
+- title: Scientist, <br> Universität Salzburg
   from: 2024
   to: ongoing
   description: |
-    Project <a href='https://uni-salzburg.elsevierpure.com/en/projects/copphil-eo-service-development-transfer'>COPPHIL - EO Service Development & Transfer</a><br>
-    Supervisors: Dr. Zahra Dabiri, Dr. Daniel Hölbling
+    Risk, Hazard & Climate Lab, Department of Geoinformatics (Z_GIS)<br>
+    - LEONA: landslide information from EO for humanitarian aid (FFG ASAP, 2024–2027)<br>
+    - <a href='https://uni-salzburg.elsevierpure.com/en/projects/copphil-eo-service-development-transfer'>CopPhil</a>: EO service development and transfer for the Philippines (ESA, 2024–2025)<br>
+    - HOT: heat periods and surface/water temperature at Lake Neusiedl from thermal satellite data (StartClim, 2024–2025)<br>
+    - ALP-Shore: controls of alpine lake shore dynamics (2026)<br>
+    - Upcoming: XAI-LAND, explainable AI for landslide forecasting through Twinning (2027–2030)<br>
+    Supervisors: Dr. Daniel Hölbling, Dr. Zahra Dabiri
+
+- title: Visiting Researcher, <br> Nanjing University
+  from: 2025
+  to: 2025
+  description: "Research stay, July 2025"
+
+- title: Co-founder, <br> Termatics
+  from: 2023
+  to: ongoing   # CHECK still active?
+  description: "Earth Observation (EO) AI thermal analytics startup <a href='https://termatics.com'>Termatics</a>"
+
+- title: MSc., <br> Universität Salzburg & Université Bretagne Sud<br>
+  from: 2021
+  to: 2023
+  description: |
+    Erasmus Mundus Joint Master Degree Programme - <a href='https://master-cde.eu/'>Copernicus Master in Digital Earth (CDE)</a> - Geodata Science Specialization <br>
+    Thesis: diffusion models for cloud inpainting in optical satellite imagery<br>
+    Thesis Supervisors: Dr. Nicolas Courty, Dr. Martin Sudmanns
 
 - title: Microwave Remote Sensing Intern, <br> Technische Universität Wien (TU Wien)<br>
   from: 2022
@@ -16,13 +45,6 @@
   description: |
     FFG Projekt -- <a href='https://projekte.ffg.at/projekt/4373929'>ROSSIHNI</a> Remote Sensing and Social Interest for Humanitarian Insights<br>
     Supervisors: Dr. Wolfgang Wagner, Dr. Mariette Vreugdenhil
-
-- title: MSc., <br> Universität Salzburg & Université Bretagne Sud<br>
-  from: 2021
-  to: 2023
-  description: |
-    Erasmus Mundus Joint Master Degree Programme - <a href='https://master-cde.eu/'>Copernicus Master in Digital Earth (CDE)</a> - Geodata Science Specialization <br>
-    Thesis Supervisors: Dr. Nicolas Courty, Dr. Martin Sudmanns
 
 - title: University Researcher, <br>University of the Philippines
   from: 2017

@@ -4,3 +4,5 @@ permalink: /
 ---
 
 {% include landing.html %}
+
+{% include latest-notes.html %}

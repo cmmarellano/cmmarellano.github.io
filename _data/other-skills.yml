@@ -1,15 +1,8 @@
-- name: Python
-  percentage: 90
-  color: danger
-
-- name: R 
-  percentage: 85
-  color: success
-  
-- name: JavaScript
-  percentage: 80
-  color: info
-  
-- name: Java, HTML, CSS
-  percentage: 75
-  color: warning
+# Programming & computing. Plain list, no levels. Order = display order.
+- name: Python (PyTorch, TensorFlow/Keras, scikit-learn)
+- name: Geospatial Python (xarray, rasterio, GeoPandas, GDAL)   # guess, please check
+- name: Spark and Apache Sedona for big geodata
+- name: R
+- name: JavaScript (Earth Engine, Leaflet)
+- name: Git, Jupyter, GPU experiment pipelines
+# Kept off the page: Java, HTML, CSS

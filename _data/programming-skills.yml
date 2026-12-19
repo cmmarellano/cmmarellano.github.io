@@ -1,27 +1,7 @@
-- name: ArcGIS/Pro/Online , QGIS
-  percentage: 95
-  color: danger
-
-- name: ENVI , SNAP
-  percentage: 95
-  color: primary
-  
+# EO & GIS software. Plain list, no levels. Order = display order.
 - name: Google Earth Engine
-  percentage: 85
-  color: danger
-  
-- name: Agisoft , Pix4d
-  percentage: 75
-  color: success
-
-- name: AutoCAD Civil 3D , SketchUp
-  percentage: 60
-  color: secondary
-  
-- name: Tableau
-  percentage: 80
-  color: warning
-  
+- name: SNAP, ENVI
+- name: QGIS, ArcGIS Pro/Online
 - name: eCognition
-  percentage: 80
-  color: danger
+- name: Agisoft Metashape, Pix4D
+# Kept off the page (older work, still true): Tableau; AutoCAD Civil 3D, SketchUp

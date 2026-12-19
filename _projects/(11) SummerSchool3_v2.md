@@ -1,4 +1,5 @@
 ---
+published: false   # hidden Dec 2026, kept for reference (see revised note)
 title: "Advances in Deep Learning for Multimedia Signal Processing"
 date: 2024-08-05
 tags: [Summer School, Deep Learning]

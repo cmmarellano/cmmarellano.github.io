@@ -1,0 +1,8 @@
+# Deep learning & AI. Plain list, no levels. Order = display order.
+- name: Spatio-temporal deep learning for satellite image time series (ConvLSTM, U-TAE)
+- name: Semantic and instance segmentation (U-Net, Mask R-CNN)
+- name: Object detection (YOLO, MMDetection)
+- name: Generative models for EO (diffusion models, GANs for cloud removal)
+- name: EO foundation models (TerraMind, Prithvi/HLS, Granite LST)   # from your terramind / hls-foundation-os / granite repos, please check
+- name: Explainable AI (SHAP, attribution for detectors)
+- name: Classical ML (random forest, SVM, decision trees)

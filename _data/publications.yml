@@ -1,0 +1,149 @@
+# Publications, newest first is NOT required: the page sorts by `date`.
+# To add one: copy a block, fill what you have, leave the rest out.
+#
+# Fields
+#   date:     YYYY-MM-DD (YYYY-MM-01 if you only know the month). Sorts and groups the list.
+#   title:    full title
+#   authors:  list, in order. Any name containing "Arellano" is shown in bold.
+#   venue:    journal / conference / repository, as you want it printed
+#   type:     journal | article | conference | poster | abstract | dataset | thesis | report | preprint
+#   doi:      bare DOI (10.xxxx/...), becomes the title link
+#   url:      used as the title link if there is no DOI
+#   pdf, code, data, slides, poster:  optional links, shown as small buttons
+#   note:     optional link to a site post about it (e.g. /notes/my-post)
+#   status:   optional, e.g. submitted / accepted (shown after the venue)
+#   selected: true  -> also listed under "Selected" at the top
+#   check:    reminder for yourself; not shown on the site
+#
+# Sources (Dec 2026): your PURE research output (pasted), OpenAlex for DOIs,
+# ResearchGate for the 2019 papers, your MSc thesis PDF.
+
+- date: 2027-02-09
+  title: "Thermal Evolution of Recent Lava Flows on the Reykjanes Peninsula from Landsat LST"
+  authors: [C. M. Arellano, D. Hölbling, J. Engblom]
+  type: poster
+  status: submitted
+  selected: true
+  check: "Which conference? Update status/venue once accepted. Strong candidate for a note (1st author, PhD/MorphEO)."
+
+- date: 2026-10-29
+  title: "Which Geo-Auxiliary Information Improves Landslide Segmentation? A Systematic Study Using a Residual Dual-Branch SegFormer"
+  authors: [A. Riche, C. M. Arellano, E. Nafieva, J. J. van Ek, Y. Rebois, P. Confuorto, S. Bianchini, D. Hölbling]
+  venue: "Remote Sensing 18(21), 3722"
+  type: journal
+  doi: 10.3390/rs18213722
+  data: https://doi.org/10.5281/zenodo.22877237
+  selected: true
+
+- date: 2026-10-28
+  title: "Malawi Multimodal Earth Observation Dataset for Landslide Mapping Following Cyclone Freddy 2023"
+  authors: [A. Riche, C. M. Arellano, E. Nafieva, J. J. van Ek, Y. Rebois, P. Confuorto, S. Bianchini, D. Hölbling]
+  venue: "Zenodo (CC BY 4.0)"
+  type: dataset
+  doi: 10.5281/zenodo.22877237
+
+- date: 2026-10-14
+  title: "Landslide information from Earth observation to support humanitarian aid"
+  authors: [D. Hölbling, C. M. Arellano, E. Nafieva]
+  venue: "Open Access Government 52(1), 342–343"
+  type: article
+  check: "Add the link to the article."
+
+- date: 2026-07-09
+  title: "Designing a Decision-Support Framework for EO-based Landslide Information"
+  authors: [C. M. Arellano, D. Hölbling, E. Nafieva, J. J. van Ek, S. Henriod, Y. Rebois, A. Schwingshandl, R. Heidrich, I. Hörbe, S. Forcieri, L. Abad]
+  venue: "AGIT – Journal für Angewandte Geoinformatik (AGIT 2026, Salzburg), 139–144"
+  type: conference
+  doi: 10.25598/agit/2026-39
+  selected: true
+  check: "PURE says Jul 2026, p. 139-144; journal name is my guess."
+
+- date: 2026-07-08
+  title: "Mapping and Visualizing Landslide Impacts and Infrastructure Accessibility Following Cyclone Freddy in Malawi"
+  authors: [D. Akbaba, E. Nafieva, C. M. Arellano, D. Hölbling, S. Forcieri, J. J. van Ek, S. Henriod, Y. Rebois]
+  type: poster
+  check: "Which conference (AGIT 2026?)."
+
+- date: 2026-06-01
+  title: "Representing spatiotemporal dynamics of glacial lakes with vector data cubes"
+  authors: [J. Engblom, D. Hölbling, C. M. Arellano, M. Sudmanns]
+  type: abstract
+  check: "Which conference? Open-access link?"
+
+- date: 2026-05-12
+  title: "Radar-Based Landslide Impact Assessment after Cyclone Freddy"
+  authors: [E. Nafieva, D. Hölbling, Z. Dabiri, C. M. Arellano, J. J. van Ek, S. Henriod, Y. Rebois, A. Schwingshandl, S. Forcieri, R. Heidrich, I. Hörbe, L. Abad]
+  type: abstract
+  check: "Which conference?"
+
+- date: 2026-05-11
+  title: "From EO to Action: User-Oriented Landslide Information for Humanitarian Aid"
+  authors: [E. Nafieva, C. M. Arellano, D. Hölbling, J. J. van Ek, S. Henriod, Y. Rebois, A. Schwingshandl, S. Forcieri, Z. Dabiri, R. Heidrich, I. Hörbe, L. Abad]
+  type: abstract
+  check: "Which conference?"
+
+- date: 2026-05-04
+  title: "Interpreting landslide susceptibility models using explainable machine learning"
+  authors: [C. M. Arellano, D. Hölbling, E. Nafieva, J. J. van Ek, S. Henriod, Y. Rebois, A. Schwingshandl, S. Forcieri, R. Heidrich, I. Hörbe, L. Abad]
+  venue: "EGU General Assembly 2026, Vienna, EGU26-13408"
+  type: poster
+  doi: 10.5194/egusphere-egu26-13408
+  selected: true
+  check: "Add poster PDF link if you want to share it."
+
+- date: 2026-03-28
+  title: "PROMETHEUS: City-scale material mapping with large vision models for emissivity-based airborne thermography"
+  authors: [D. Tiede, M. Sudmanns, M. Aragón, J. Gomez, C. M. Arellano, D. Rüdisser, E. S. Klaußner, G. Koren]
+  venue: "EGU General Assembly 2026, Vienna, EGU26-22977"
+  type: abstract
+  doi: 10.5194/egusphere-egu26-22977
+
+- date: 2026-03-14
+  title: "An Overview of Earth Observation Resources and Services for Landslide Detection in Humanitarian Contexts"
+  authors: [E. Nafieva, C. M. Arellano, D. Hölbling, J. J. van Ek, S. Henriod, Y. Rebois, A. Schwingshandl, S. Forcieri, Z. Dabiri, R. Heidrich, I. Hörbe, L. Abad]
+  venue: "EGU General Assembly 2026, Vienna, EGU26-17494"
+  type: abstract
+  doi: 10.5194/egusphere-egu26-17494
+
+- date: 2026-02-06
+  title: "Earth Observation-derived Landslide Information to Support Humanitarian Aid"
+  authors: [E. Nafieva, C. M. Arellano, D. Hölbling, S. Henriod, Y. Rebois, L. Jessen, A. Schwingshandl, S. Forcieri, Z. Dabiri, L. Abad]
+  type: abstract
+  check: "Which conference? Open-access link?"
+
+- date: 2025-07-01
+  title: "Landslide Data for Action: EO-based Mapping to Support Humanitarian Response"
+  authors: [S. Forcieri, C. M. Arellano, E. Nafieva, S. Henriod, D. Hölbling, S. M. Sanjida Anjum, Z. Dabiri, A. Schwingshandl, Y. Rebois, L. Jessen]
+  type: poster
+  check: "Which conference?"
+
+- date: 2025-04-24
+  title: "Analyse der Auswirkungen von Hitzeperioden auf die Oberflächen- und Wassertemperatur in der Region Neusiedler See – Seewinkel mit thermischen Satellitendaten"
+  authors: [V. Streifeneder, C. M. Arellano, Z. Dabiri, D. Hölbling]
+  venue: "Project report (StartClim, HOT)"
+  type: report
+  check: "Open-access link? Is 'project report' the right label?"
+
+- date: 2023-06-30
+  title: "Cloudpainting: Image Inpainting of Clouds using Stable Diffusion"
+  authors: [C. M. Arellano]
+  venue: "MSc thesis, Paris Lodron Universität Salzburg & Université Bretagne Sud. Supervisors: N. Courty, M. Sudmanns"
+  type: thesis
+  note: /projects/msc-thesis-cloud-inpainting
+  check: "Add a public PDF or repo link if you want one."
+
+- date: 2019-12-01
+  title: "Multi-temporal Analysis of Dense and Sparse Forests' Radar Backscatter using Sentinel-1A Collection in Google Earth Engine"
+  authors: [C. M. Arellano, A. A. Maralit, E. C. Paringit, C. J. Sarmiento, R. A. Faelga, F. A. Tandoc, C. Vidad, R. Lopez, F. J. Pamittan]
+  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19 (PhilGEOS x GeoAdvances 2019, Manila)"
+  type: conference
+  url: https://www.researchgate.net/publication/338132580
+  check: "Swap url for the ISPRS Archives DOI (10.5194/isprs-archives-XLII-4-W19-...)."
+
+- date: 2019-11-30
+  title: "Spectral Characterization of a Closed Canopy and Open Canopy Forest in Northern Sierra Madre Natural Park"
+  authors: [C. Vidad, C. J. Sarmiento, C. Arellano, R. Faelga, R. Lopez, A. Maralit, F. Pamittan, F. Tandoc, E. Paringit]
+  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19 (PhilGEOS x GeoAdvances 2019, Manila)"
+  type: conference
+  url: https://www.researchgate.net/publication/338131582
+  check: "Swap url for the ISPRS Archives DOI."
