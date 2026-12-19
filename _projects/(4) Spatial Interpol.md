@@ -1,4 +1,5 @@
 ---
+order: 4
 name: Spatial Interpolation
 tools: [ArcGISPro, ArcGIS Online]
 tags: [Spatial Analysis, Temperature, Interpolation]

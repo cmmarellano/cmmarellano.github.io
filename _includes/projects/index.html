@@ -3,7 +3,7 @@
   Sections come from front matter in _projects/*.md:
     group: flagship  -> large cards, sorted by `order`
     group: msc       -> MSc deep learning cards, sorted by `order` (section hidden while empty)
-    anything else    -> compact "Earlier work" list
+    anything else    -> "Earlier work" cards, sorted by `order` (no order = after, by filename)
   Hide a project without deleting it: `published: false`.
 {%- endcomment -%}
 
@@ -32,19 +32,16 @@
 {% endif %}
 
 <h2 class="mx-3 mt-5">Earlier work</h2>
-<p class="text-muted mx-3">Coursework and GIS projects from before my PhD.</p>
-<ul class="earlier-work mx-3">
-  {% for project in site.projects %}
-    {%- if project.group == "flagship" or project.group == "msc" -%}{%- continue -%}{%- endif -%}
-    {%- if project.external_url -%}
-      {%- assign project_url = project.external_url -%}
-    {%- else -%}
-      {%- assign project_url = project.url | relative_url -%}
-    {%- endif -%}
-    <li class="mb-2">
-      <a href="{{ project_url }}">{{ project.name }}</a>
-      {%- if project.description %} <span class="text-muted">· {{ project.description }}</span>{% endif %}
-      {%- if project.tools %} <small class="text-muted">({{ project.tools | join: ", " }})</small>{% endif %}
-    </li>
+<p class="text-muted mx-3">BSc thesis, GIS and data visualization projects from before my PhD.</p>
+{%- assign earlier = "" | split: "" -%}
+{%- for project in site.projects -%}
+  {%- unless project.group == "flagship" or project.group == "msc" -%}
+    {%- assign earlier = earlier | push: project -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign earlier = earlier | sort: "order", "last" %}
+<div class="card-columns m-3">
+  {% for project in earlier %}
+    {% include projects/local-card.html %}
   {% endfor %}
-</ul>
+</div>

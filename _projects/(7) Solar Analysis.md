@@ -1,4 +1,5 @@
 ---
+order: 7
 name: Solar Analysis
 tools: [ArcGISPro]
 tags: [Solar Analysis]

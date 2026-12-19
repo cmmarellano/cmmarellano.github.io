@@ -1,4 +1,5 @@
 ---
+order: 1
 name: Trip Dashboard in Tableau
 tools: [Tableau]
 image: https://i.imgur.com/ljnGQki.png

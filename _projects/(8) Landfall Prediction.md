@@ -2,7 +2,9 @@
 name: Landfall Prediction
 tools: [RapidMiner, Machine Learning]
 tags: [Machine Learning, Hurricane]
-image: https://cdn.mos.cms.futurecdn.net/LgUEAUwPnMqYZjewzVtuUm.gif
+image: https://i.imgur.com/GAAiX7q.png   # was a hotlinked magazine GIF; now your own ArcGIS map of hurricane points (CHECK it looks right on the card)
+group: msc
+order: 7
 description: Hurricane Analysis- Landfall Prediction using Machine Learning
 external_url: 
 ---

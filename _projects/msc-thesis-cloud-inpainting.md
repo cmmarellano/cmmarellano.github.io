@@ -1,11 +1,12 @@
 ---
 name: " Stable diffusion model for cloud removal"
+image: /assets/img/msc/cloud-inpainting/reverse-diffusion.png
 group: flagship
 order: 4
-tools: [Diffusion Models, PyTorch, Inpainting, Sentinel-2]
+tools: [Diffusion Models, PyTorch, Inpainting, VENµS]
 description: "Treating cloud removal as image inpainting with a conditional diffusion model, trained on Perlin-noise simulated clouds."
 ---
-<!-- TODO(Carla): add a results figure (input / mask / output) and link the repo or thesis PDF. Sentinel-2 tag is a guess. -->
+<!-- TODO(Carla): link the repo or thesis PDF if public. -->
 
 # Conditional diffusion for cloud removal
 

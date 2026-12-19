@@ -1,4 +1,5 @@
 ---
+published: false   # hidden Dec 2026: replaced by one note per school
 title: "Three schools from my MSc year, in one note"
 description: "Multi-sensor EO in Salzburg, geovisualization in Olomouc, and deep learning for signal processing: what each one added."
 tags: [Training, Deep Learning, Earth Observation]

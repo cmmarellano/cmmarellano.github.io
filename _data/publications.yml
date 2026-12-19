@@ -129,21 +129,47 @@
   authors: [C. M. Arellano]
   venue: "MSc thesis, Paris Lodron Universität Salzburg & Université Bretagne Sud. Supervisors: N. Courty, M. Sudmanns"
   type: thesis
+  url: https://eplus.uni-salzburg.at/Abschlussarbeiten/content/titleinfo/9162111
   note: /projects/msc-thesis-cloud-inpainting
-  check: "Add a public PDF or repo link if you want one."
 
 - date: 2019-12-01
   title: "Multi-temporal Analysis of Dense and Sparse Forests' Radar Backscatter using Sentinel-1A Collection in Google Earth Engine"
   authors: [C. M. Arellano, A. A. Maralit, E. C. Paringit, C. J. Sarmiento, R. A. Faelga, F. A. Tandoc, C. Vidad, R. Lopez, F. J. Pamittan]
-  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19 (PhilGEOS x GeoAdvances 2019, Manila)"
+  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19, 23–30 (PhilGEOS x GeoAdvances 2019, Manila)"
   type: conference
-  url: https://www.researchgate.net/publication/338132580
-  check: "Swap url for the ISPRS Archives DOI (10.5194/isprs-archives-XLII-4-W19-...)."
+  doi: 10.5194/isprs-archives-XLII-4-W19-23-2019
 
 - date: 2019-11-30
   title: "Spectral Characterization of a Closed Canopy and Open Canopy Forest in Northern Sierra Madre Natural Park"
   authors: [C. Vidad, C. J. Sarmiento, C. Arellano, R. Faelga, R. Lopez, A. Maralit, F. Pamittan, F. Tandoc, E. Paringit]
-  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19 (PhilGEOS x GeoAdvances 2019, Manila)"
+  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19, 463–469 (PhilGEOS x GeoAdvances 2019, Manila)"
   type: conference
-  url: https://www.researchgate.net/publication/338131582
-  check: "Swap url for the ISPRS Archives DOI."
+  doi: 10.5194/isprs-archives-XLII-4-W19-463-2019
+
+- date: 2019-11-29
+  title: "Canopy Cover Estimation from Satellite Data for Acacia mangium Plantation, Basay, Negros Oriental"
+  authors: [F. A. M. Tandoc, C. J. S. Sarmiento, E. C. Paringit, A. M. Tamondong, F. J. O. Pamittan, R. A. G. Faelga, A. A. C. Maralit, R. A. Lopez, C. M. Arellano, C. Z. Vidad]
+  venue: "Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci. XLII-4/W19, 421–423 (PhilGEOS x GeoAdvances 2019, Manila)"
+  type: conference
+  doi: 10.5194/isprs-archives-XLII-4-W19-421-2019
+
+- date: 2019-11-28
+  title: "Development of an Automated System for Monitoring the Performance of Reforestation Activities Using Google Earth Engine"
+  authors: [R. A. Lopez, A. A. C. Maralit, E. C. Paringit, C. J. S. Sarmiento, R. A. G. Faelga, F. A. M. Tandoc, C. Z. Vidad, C. M. Arellano, F. J. O. Pamittan, A. M. Tamondong]
+  type: conference
+  check: "Venue and link: the CV entry is cut off. ACRS 2019 or ISPRS Archives?"
+
+- date: 2019-10-14
+  title: "Development of a Satellite-based Modular Mapping and Assessment Program for Rice Production for the Philippines: The MaPalay Project Experience"
+  authors: [C. M. Arellano, R. Lopez, E. C. Paringit, C. J. Sarmiento]
+  venue: "40th Asian Conference on Remote Sensing (ACRS 2019), Daejeon"
+  type: conference
+  pdf: http://acrs2019.sigongji.com/wp/pdf/MoC2-2.pdf
+  check: "Date is ACRS 2019's first day (14–18 Oct 2019); city from memory, please confirm."
+
+- date: 2017-06-01
+  title: "Coconut Fractional Cover Estimation Using Mixture Tuned Matched Filtering (MTMF) of Landsat Image"
+  authors: [C. M. Arellano, J. T. Diaz]
+  venue: "BSc thesis, Department of Geodetic Engineering, University of the Philippines Diliman. Adviser: A. C. Blanco"
+  type: thesis
+  check: "Month is a guess. Add the project-card link (note: /projects/...) once that page exists, and a PDF link if you want to share it."

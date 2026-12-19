@@ -22,10 +22,9 @@
 # ---------- 2026 ----------
 - date: 2026-11-26
   kind: talk
-  title: "Young Scientists Pitch 2026"
-  event: "Young Scientists Pitch"
-  place: ""
-  check: "What did you pitch, and where? A title for the pitch would read better than the event name."
+  title: "Monitoring of Geomorphic Processes Using Deep Learning and Multi-temporal EO Data"
+  event: "Young Scientists Pitch, Disaster Resilience Days 2026"
+  place: "Munich"
 
 - date: 2026-11-24
   end: 2026-11-26
@@ -39,17 +38,16 @@
   end: 2026-11-20
   kind: lecture
   title: "Monitoring of Geomorphic Processes Using Multi-temporal Earth Observation Data"
-  event: "Guest lecture, with D. Hölbling and J. J. van Ek"
-  place: ""
-  check: "Host university / course and city."
+  event: "Guest lecture, Charles University (with D. Hölbling and J. J. van Ek)"
+  place: "Prague"
 
-- date: 2026-10-05
-  end: 2026-10-12
+- date: 2026-10-06
+  end: 2026-10-10
   kind: school
   title: "International School on Drone and VR for Volcano-Tectonic Studies at Etna"
-  event: ""
-  place: "Etna, Sicily"
-  check: "Organizer?"
+  event: "Univ. Milano-Bicocca & INGV Osservatorio Etneo"
+  place: "Nicolosi, Sicily"
+  note: /notes/etna-drone-vr-school
 
 - date: 2026-09-10
   end: 2026-09-24
@@ -105,9 +103,8 @@
 - date: 2025-07-27
   kind: talk
   title: "Geography for a Sustainable World – International Students Workshop"
-  event: "Talk with D. Hölbling and E. Nafieva"
+  event: "China Exchange Program for Young Talents, Nanjing University"
   place: "Nanjing"
-  check: "Place is a guess (during your Nanjing stay). Your talk title?"
 
 - date: 2025-07-13
   end: 2025-07-28
@@ -124,34 +121,56 @@
   place: "Vienna"
   check: "Event is my guess from the dates (23–27 June 2025). Please confirm."
 
+# ---------- 2024 ----------
+- date: 2024-06-01
+  kind: talk
+  title: "Satellite thermography applications and thermal analytics services"
+  event: "Pitch at the 10th EODC Forum (FFG session on the Austrian EO marketplace) and the Urban Innovation Vienna Barcamp"
+  place: "Vienna"
+  check: "Exact day?"
+
 # ---------- earlier ----------
-- date: 2023-06-01
+- date: 2023-08-18
+  end: 2023-08-24
   kind: school
+  title: "I.E.C.T. Hermann Hauser Summer School on Entrepreneurship"
+  event: "GIN Austria fellow, pitching Termatics"
+  place: "Tyrol"
+  note: /notes/iect-summer-school-entrepreneurship
+  check: "CV says Innsbruck, organizer says Wattens."
+
+- date: 2023-06-01
+  kind: school-unconfirmed   # hidden until confirmed: set back to "school"
   title: "HDCRS Summer School 2023 (High Performance and Disruptive Computing in Remote Sensing)"
   event: "IEEE GRSS HDCRS"
   place: ""
   check: "Guess from your HDCRS2023 repo. Confirm you attended, plus date and place."
 
-- date: 2022-07-01
+- date: 2022-06-28
+  end: 2022-07-05
   kind: school
   title: "GI Salzburg Summer School: multi-sensor Earth observation in practice"
   event: "Z_GIS, Universität Salzburg"
   place: "Salzburg"
-  check: "Month is a guess."
+  note: /notes/gi-salzburg-summer-school-2022
 
-- date: 2022-04-01
+- date: 2022-04-06
+  end: 2022-04-08
   kind: school
   title: "International Spring School on Visualization: Maps, Culture & Diversity"
   event: "Palacký University Olomouc"
   place: "Olomouc"
-  check: "Month is a guess."
+  note: /notes/iss-visualization-olomouc-2022
+  check: "Online or on site?"
 
-- date: 2022-01-01
+- date: 2022-03-03
+  end: 2022-03-05
   kind: school
   title: "IEEE Winter School on Advances in Deep Learning for Multimedia Signal Processing"
   event: "IEEE"
-  place: ""
-  check: "Year and place unknown."
+  place: "Surat, India"
+  note: /notes/ieee-winter-school-deep-learning
+  check: "Online?"
 
 - date: 2019-11-14
   kind: talk

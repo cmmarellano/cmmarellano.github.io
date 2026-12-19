@@ -1,4 +1,5 @@
 ---
+order: 2
 name: Quantitative Flow Map in Tableau
 tools: [Tableau]
 image: https://i.imgur.com/qHKh1QU.png

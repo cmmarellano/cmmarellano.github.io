@@ -1,4 +1,5 @@
 ---
+order: 5
 name: Distance Analysis
 tools: [ArcGISPro, ArcGIS Online]
 tags: [Distance Analysis, Proximity Analysis]
