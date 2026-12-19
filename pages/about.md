@@ -13,6 +13,9 @@ weight: 3
 
 I develop deep learning methods to *monitor* landforms from space, not just map them: following landslides, lava flows and lake shores through Sentinel-1/-2 and Landsat time series as objects that change. I want to know when temporal and multimodal (optical, radar, thermal) information actually helps. This is my PhD work in the FWF project **MorphEO**. Applied projects on landslides for humanitarian aid, thermal monitoring and Copernicus capacity building keep it grounded; see [Research](/research/).
 
+<img src="{{ '/assets/img/about/morpheo-framework.jpg' | relative_url }}" alt="From landslides, lava flows and glacial lakes in multimodal satellite image time series to linked, time-indexed geomorphic objects" style="width:100%; height:auto; margin: 0.5rem 0 0.25rem;">
+<p class="text-muted small">The idea in one picture: landslides, lava flows and glacial lakes seen in multimodal image time series, encoded and decoded into objects that keep their identity through time. From my DocDay 2026 poster.</p>
+
 ### Research interests
 
 - Spatio-temporal deep learning for satellite image time series
@@ -27,7 +30,13 @@ I develop deep learning methods to *monitor* landforms from space, not just map 
 **Earth observation:** optical, SAR and thermal data, object-based image analysis, LiDAR and photogrammetry, geodetic surveying<br>
 **Tools:** Python (PyTorch, geospatial stack), Spark/Sedona, R, Google Earth Engine, SNAP, QGIS/ArcGIS, eCognition
 
-[CV (PDF)](/assets/file/CV_Arellano_Dec2026.pdf) · [ORCID](https://orcid.org/0009-0009-6648-964X) · [PURE](https://uni-salzburg.elsevierpure.com/en/persons/carla-mae-arellano/)
+<p>{% for logo in site.data.skill-logos %}<img src="{{ '/assets/img/logos/' | append: logo.file | append: '.svg' | relative_url }}" alt="{{ logo.name }}" title="{{ logo.name }}" width="24" height="24" style="margin: 0 12px 10px 0;">{% endfor %}</p>
+
+### Beyond the lab
+
+After our master's in the [Copernicus Master in Digital Earth](https://master-cde.eu/), I co-founded the EO thermal analytics startup [Termatics](https://termatics.com) with my amazing colleagues [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). It is where I learned to turn thermal imagery into something a city or a building owner can act on.
+
+[CV](/cv/) · [ORCID](https://orcid.org/0009-0009-6648-964X) · [PURE](https://uni-salzburg.elsevierpure.com/en/persons/carla-mae-arellano/)
 
 {% comment %}
 Detailed skill lists, hidden Dec 2026 (data still in _data/skills-ai.yml, skills-eo.yml, other-skills.yml, programming-skills.yml):

@@ -1,8 +1,8 @@
 ---
 name: "Correlation of radar soil moisture and leaf area index (LAI) for humanitarian insight"
 image: /assets/img/projects/rossihni-soil-moisture-anomalies.jpg
-group: flagship
-order: 5
+group: msc
+order: 8
 tools: [Sentinel-1, Soil Moisture, LAI, ESA CCI Land Cover, Python]
 description: "TU Wien internship: how Sentinel-1 backscatter and vegetation (LAI) co-vary across land cover in drought-prone Mozambique."
 ---

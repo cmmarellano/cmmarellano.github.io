@@ -1,4 +1,5 @@
 ---
+published: false   # retired Dec 2026: Projects page is now Research; kept for reference
 layout: page
 title: Research
 permalink: /research/

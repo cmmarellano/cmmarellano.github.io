@@ -10,10 +10,18 @@
 {%- assign flagships = site.projects | where: "group", "flagship" | sort: "order" -%}
 {%- assign msc_work  = site.projects | where: "group", "msc" | sort: "order" -%}
 
-<p class="lead mt-5 mx-3">
-  Research and applied work in AI for Earth observation: spatio-temporal deep learning,
-  thermal and radar remote sensing, and EO services for decision makers.
-</p>
+<div class="mt-5 mx-3">
+  <p class="lead">
+    I work on AI for Earth observation: deep learning on multi-modal satellite data (optical, SAR, thermal)
+    to map and monitor natural hazards and surface change, from landslides and lava flows to urban heat.
+  </p>
+  <p class="text-muted">
+    Publications are listed on
+    <a href="https://orcid.org/0009-0009-6648-964X">ORCID</a> and
+    <a href="https://uni-salzburg.elsevierpure.com/en/persons/carla-mae-arellano/publications/">PURE</a>.
+    Talks and teaching are on <a href="{{ '/talks/' | relative_url }}">Talks</a>.
+  </p>
+</div>
 
 <h2 class="mx-3 mt-4">Current and flagship work</h2>
 <div class="card-columns m-3">

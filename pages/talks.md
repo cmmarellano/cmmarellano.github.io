@@ -8,7 +8,7 @@ weight: 1.5
 {% include research/style.html %}
 
 <div class="worklist wl-intro" markdown="1">
-Talks, posters, teaching, fieldwork and the schools I've taken part in. Papers are on [Research](/research/).
+Talks, posters, teaching, fieldwork and the schools I've taken part in. Research and papers are on [Research](/research/).
 </div>
 
 <div class="worklist">

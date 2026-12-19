@@ -5,7 +5,7 @@ order: 6
 published: true   # draft
 date: 2022-12-01
 tools: [CUDA, PyCUDA, HPC, Apache Sedona, Python]
-image: /assets/img/msc/pycuda/gaussian.png
+image: https://upload.wikimedia.org/wikipedia/commons/b/b9/Nvidia_CUDA_Logo.jpg   # PyCUDA has no logo of its own; NVIDIA CUDA logo (Wikimedia Commons)
 description: "Writing CUDA kernels from Python for grayscale conversion, histograms and convolution filters."
 ---
 <!-- CHECK(Carla): optional post. It is less on-message than the others; you could keep it as a short card or fold it into an "HPC" line on the CV. There is no CPU baseline in the notebook, so I did not claim a speed-up. The Sedona/SpaceNet-2 scripts are in the same repo if you want to add a paragraph on them. -->

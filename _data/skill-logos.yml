@@ -1,0 +1,16 @@
+# Small logo strip on the About page. file = name of the SVG in assets/img/logos/ (from simpleicons.org, CC0).
+# To add one: download the SVG from simpleicons.org into assets/img/logos/ and add a line here.
+- {name: Python, file: python}
+- {name: PyTorch, file: pytorch}
+- {name: TensorFlow, file: tensorflow}
+- {name: scikit-learn, file: scikitlearn}
+- {name: Hugging Face, file: huggingface}
+- {name: Jupyter, file: jupyter}
+- {name: GeoPandas, file: geopandas}
+- {name: GDAL, file: gdal}
+- {name: Apache Spark, file: apachespark}
+- {name: R, file: r}
+- {name: Google Earth Engine, file: googleearthengine}
+- {name: QGIS, file: qgis}
+- {name: ArcGIS, file: arcgis}
+- {name: Git, file: git}

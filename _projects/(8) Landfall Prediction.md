@@ -2,7 +2,7 @@
 name: Landfall Prediction
 tools: [RapidMiner, Machine Learning]
 tags: [Machine Learning, Hurricane]
-image: https://i.imgur.com/GAAiX7q.png   # was a hotlinked magazine GIF; now your own ArcGIS map of hurricane points (CHECK it looks right on the card)
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Hurricane_Isabel_from_ISS.jpg/1280px-Hurricane_Isabel_from_ISS.jpg   # Hurricane Isabel from the ISS, NASA JSC, public domain (Wikimedia Commons)
 group: msc
 order: 7
 description: Hurricane Analysis- Landfall Prediction using Machine Learning
