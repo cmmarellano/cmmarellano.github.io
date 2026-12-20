@@ -2,7 +2,7 @@
 name: "Thermal EO Analytics"
 image: /assets/img/projects/topview.png
 group: flagship
-order: 3
+order: 4
 tools: [Thermal EO, Sentinel-HLS, Datacube, Deep Learning, Large Vision Models, Emissivity]
 description: "Technical work on: a gap-free hourly LST data cube for Austrian cities, emissivity-corrected city-scale thermal mapping with large vision models, and drone–satellite thermal calibration."
 external_url:

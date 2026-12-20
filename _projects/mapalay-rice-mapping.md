@@ -1,6 +1,6 @@
 ---
 name: "Rule-based rice mapping from Sentinel-1 VH"
-image: /assets/img/projects/mapalay-rice-bataan.jpg
+image: /assets/img/projects/mapalay.png
 order: -1
 tools: [Sentinel-1, SAR, SNAP Plug-in, Rule-based Classification, Rice]
 description: "An open-source algorithm that maps rice areas, start of season and LAI from Sentinel-1 VH time series (ACRS 2019)."

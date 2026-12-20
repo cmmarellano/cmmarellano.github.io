@@ -32,7 +32,7 @@ I work on deep learning for satellite image time series, focused on landforms th
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px; margin: 0.75rem 0 1.5rem;">{% for logo in site.data.skill-logos %}<img src="{{ '/assets/img/logos/' | append: logo.file | append: '.svg' | relative_url }}" alt="{{ logo.name }}" title="{{ logo.name }}" style="display:inline-block; width:26px; height:26px; margin:0;">{% endfor %}</div>
 
-### Termatics
+### Beyond research
 
 After our master's in the [Copernicus Master in Digital Earth](https://master-cde.eu/), I co-founded [Termatics](https://termatics.com) with [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). We put our problem-solving skills and our interest in thermal satellite data and methods into helping cities map heat: city-scale thermal analytics from satellite, airborne and drone data, developed through projects such as PROMETHEUS and TopView with support from Startup Salzburg and ESA BIC Austria.
 
