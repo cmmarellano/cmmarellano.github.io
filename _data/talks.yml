@@ -84,6 +84,7 @@
   place: "Vienna"
   url: https://doi.org/10.5194/egusphere-egu26-13408
   check: "Exact day of the poster session."
+  note: /notes/poster-explainable-landslide-susceptibility
 
 # ---------- 2025 ----------
 - date: 2025-09-12
@@ -120,6 +121,7 @@
   event: "ESA Living Planet Symposium 2025"
   place: "Vienna"
   poster: https://copphil.philsa.gov.ph/wp-content/uploads/2025/06/ESALPS_Copphil_Poster_120x150-1.pdf
+  note: /notes/poster-copphil-eo-capacity
 
 - date: 2025-06-01
   kind: talk

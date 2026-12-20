@@ -5,7 +5,8 @@ tags: [PhD, Spatio-temporal Deep Learning, Landslides]
 ---
 
 <!-- DRAFT (not published: files in _drafts/ are not built). Move to _posts/ as YYYY-MM-DD-title.md when ready.
-     Drafted from MorphEO_PhD/README_3.md. Please check every claim. -->
+     Drafted from MorphEO_PhD/README_3.md. Please check every claim: these three questions differ from the framing on the PhD card (identity, change vs new object, robustness). Pick one wording for both.
+     Could link the resources repo: https://github.com/cmmarellano/morpheo -->
 
 My PhD is about spatio-temporal deep learning for monitoring geomorphic features, such as landslides and lava flows, in satellite image time series. Three questions drive it:
 

@@ -5,7 +5,8 @@ tags: [Paper, Dataset, Landslides, SAR, Deep Learning]
 ---
 
 <!-- DRAFT (files in _drafts/ are not built). To publish: move to _posts/ as 2026-10-29-sar-coherence-landslide-segmentation.md
-     Written from the paper abstract and the Zenodo record. Please check every claim and add: your role, one figure, and the code link if public. -->
+     Written from the paper abstract and the Zenodo record. CHECK: the dataset DOI here (zenodo.22877237) differs from your CV (zenodo.22877238); one of them is wrong.
+     Please check every claim and add: your role, one figure, and the code link if public. -->
 
 After Tropical Cyclone Freddy hit southern Malawi in March 2023, thousands of rainfall-induced landslides had to be mapped fast. Most deep learning work on this uses optical imagery alone, and rarely asks whether the extra layers we add (terrain, SAR, indices) still help in a region the model has never seen.
 

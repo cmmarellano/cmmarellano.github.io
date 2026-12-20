@@ -25,6 +25,8 @@ The core question is how learned features and geomorphic constraints can separat
 
 **Current work:** baselines on Sen12Landslides (Sentinel-1/2 landslide time series) and (2nd application) thermal LST of lava flows on the Reykjanes Peninsula (see [Land surface temperature](/projects/lst-calibration)).
 
+**Resources:** [MorphEO resources on GitHub](https://github.com/cmmarellano/morpheo), my curated list of study areas, datasets and methods for multi-temporal landslide and geomorphic mapping.
+
 **Fieldwork:** UAV data collection over lava flows and glacial lakes in Iceland.
 {: #uav-fieldwork}
 <!-- CHECK(Carla): add year, sites (e.g. which lava field / lakes), drone and sensors (RGB, thermal, multispectral?), and one photo or orthomosaic under assets/img/projects/ if you have one. -->
