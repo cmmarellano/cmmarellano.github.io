@@ -12,7 +12,7 @@
 #   pdf, code, data, slides, poster:  optional links, shown as small buttons
 #   note:     optional link to a site post about it (e.g. /notes/my-post)
 #   status:   optional, e.g. submitted / accepted (shown after the venue)
-#   selected: true  -> also listed under "Selected" at the top
+#   selected: true  -> (not shown at the moment; kept in case you want a Selected block back)
 #   check:    reminder for yourself; not shown on the site
 #
 # Sources (Dec 2026): your PURE research output (pasted), OpenAlex for DOIs,
