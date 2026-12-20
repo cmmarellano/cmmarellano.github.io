@@ -1,6 +1,4 @@
 ---
-in_notes: true   # listed on Notes, linking to this page
-date: 2026-03-01   # PhD start (CV 03/2026)
 name: "Spatio-temporal deep learning for geomorphic features"
 image: /assets/img/projects/phd-framework-diagram.jpg
 group: flagship

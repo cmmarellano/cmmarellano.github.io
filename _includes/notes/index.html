@@ -1,13 +1,9 @@
 {%- comment -%}
   Notes list: one line per post, grouped by year (date, title, one-line summary).
   The summary is the post's `description`; hidden posts use `published: false`.
-  Research cards with `in_notes: true` (plus a `date:`) are listed too and link straight to the card page,
-  so nothing is copied. Bump the card's date when you update it; remove in_notes to take it out of Notes.
 {%- endcomment -%}
 <div class="notes-list mt-4">
-{%- assign card_notes = site.projects | where: "in_notes", true -%}
-{%- assign entries = site.posts | concat: card_notes | sort: "date" | reverse -%}
-{%- assign posts_by_year = entries | group_by_exp: "post", "post.date | date: '%Y'" -%}
+{%- assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
 {%- for year in posts_by_year %}
   <h2 class="mt-4">{{ year.name }}</h2>
   <ul class="list-unstyled">
@@ -15,10 +11,8 @@
     {%- if post.external_url -%}{%- assign post_url = post.external_url -%}{%- else -%}{%- assign post_url = post.url | relative_url -%}{%- endif %}
     <li class="mb-3">
       <span class="text-muted text-monospace mr-2">{{ post.date | date: "%b %d" }}</span>
-      {%- if post.collection == "projects" -%}{%- assign post_title = post.name -%}{%- else -%}{%- assign post_title = post.title -%}{%- endif %}
-      <a href="{{ post_url }}"><b>{{ post_title }}</b></a>
+      <a href="{{ post_url }}"><b>{{ post.title }}</b></a>
       {%- if post.description %}<br><span class="text-muted">{{ post.description }}</span>{% endif %}
-      {%- if post.collection == "projects" %}<br><span class="badge badge-pill text-muted border mr-1">Research</span>{% endif %}
       {%- if post.tags.size > 0 %}<br>{% for tag in post.tags %}<a class="no-underline" href="{{ tag | slugify | prepend: '/blog/tags#' | relative_url }}"><span class="badge badge-pill text-primary border border-primary mr-1">{{ tag }}</span></a>{% endfor %}{% endif %}
     </li>
   {%- endfor %}
