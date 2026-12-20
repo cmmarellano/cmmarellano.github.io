@@ -1,0 +1,17 @@
+# Small row of field/data tools under the applications chain on the Research page.
+# key: drawn icon in _includes/research/applications.html (gnss, uav, datacube)
+# links: one or more {text, url}
+- key: gnss
+  label: GNSS
+  links:
+    - { text: "forest field survey", url: /projects/early-s1-forest-backscatter }
+- key: uav
+  label: UAV
+  links:
+    - { text: "Iceland fieldwork", url: "/projects/phd-morpheo#uav-fieldwork" }
+    - { text: "Drone2Sat", url: "/projects/termatics#drone2sat-dronesatellite-thermal-calibration-esa-bic-austria-20242026" }
+    - { text: "Etna school", url: /notes/school-etna-drone-vr }
+- key: datacube
+  label: Datacube
+  links:
+    - { text: "TopView", url: "/projects/termatics#topview-austrian-thermal-data-cube-ffg-20252026" }

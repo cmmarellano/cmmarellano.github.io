@@ -26,11 +26,13 @@
   </p>
 </div>
 
-<h2 class="mx-3 mt-4">Applications</h2>
-<div class="mx-3">{% include research/applications.html %}</div>
+<div class="mx-3 mt-4">{% include research/applications.html %}</div>
 
-<h2 class="mx-3 mt-5">Study sites</h2>
-<div class="mx-3">{% include research/study-map.html %}</div>
+{%- comment -%}
+  Study sites map: hidden for now. To show it again, put this line back on the page:
+  <h2 class="mx-3 mt-5">Study sites</h2><div class="mx-3">{% include research/study-map.html %}</div>
+  Sites live in _data/study_sites.yml.
+{%- endcomment %}
 
 <h2 class="mx-3 mt-5">Current and flagship work</h2>
 <div class="row m-2">

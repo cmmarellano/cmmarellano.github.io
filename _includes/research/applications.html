@@ -1,35 +1,65 @@
 {%- comment -%}
-  Applications strip. Data: _data/applications.yml (entries with strip: false are map-only).
+  Small hand-drawn style diagram: chain of applications, then a row of tools.
+  Data: _data/applications.yml (order, label, card) and _data/toolkit.yml.
+  Icons are line drawings below, keyed by `key`; they use currentColor so they follow light/dark mode.
 {%- endcomment -%}
+{%- capture ic_coconut -%}<path d="M25 44c-1-9 0-17 2-25"/><path d="M27 19c-5-5-12-5-17-1M27 19c3-6 10-8 15-5M27 19c-1-6-6-10-11-10M27 19c5-3 11-2 14 2M27 19c-6 0-10 4-11 9"/><circle cx="24.5" cy="22.5" r="2.2"/><circle cx="29" cy="23" r="2.2"/><path d="M14 44h22"/>{%- endcapture -%}
+{%- capture ic_rice -%}<path d="M24 44V20M24 44c-2-8-5-13-9-17M24 44c2-8 5-13 9-17"/><path d="M24 20c3-3 6-3 8 1M15 27c-3-2-4-6-2-9M33 27c3-1 5-4 4-8"/><circle cx="27" cy="20" r="1.2"/><circle cx="30.5" cy="21.5" r="1.2"/><circle cx="13.5" cy="22" r="1.2"/><circle cx="14" cy="25.5" r="1.2"/><circle cx="36" cy="22" r="1.2"/><circle cx="35" cy="25.5" r="1.2"/><path d="M6 44h36M10 40h6M32 40h6"/>{%- endcapture -%}
+{%- capture ic_forest -%}<path d="M16 8l-8 14h4l-6 11h20l-6-11h4z"/><path d="M16 33v9"/><path d="M33 14l-7 12h3l-5 9h18l-5-9h3z"/><path d="M33 35v7"/><path d="M5 43h38"/>{%- endcapture -%}
+{%- capture ic_drought -%}<circle cx="34" cy="12" r="5"/><path d="M34 3v2M43 12h-2M40.5 5.5l-1.5 1.5M27.5 5.5l1.5 1.5M40.5 18.5l-1.5-1.5"/><path d="M5 30h38"/><path d="M12 30l3 5-3 4 2 4M24 30l-2 4 4 3-1 6M35 30l2 4-3 3 2 5"/><path d="M15 35l5 1M26 37l5-1"/>{%- endcapture -%}
+{%- capture ic_clouds -%}<path d="M12 34h24a7 7 0 0 0 0-14 10 10 0 0 0-19-2 8 8 0 0 0-5 16z"/><path d="M14 40h6M24 40h10"/>{%- endcapture -%}
+{%- capture ic_urban-heat -%}<path d="M6 42V22h9v20M15 42V12h10v30M25 42V26h8v16"/><path d="M9 26h3M9 31h3M18 17h4M18 22h4M18 27h4"/><path d="M38 9c-2 3 2 5 0 8s2 5 0 8M43 13c-2 3 2 5 0 8"/><path d="M4 42h40"/>{%- endcapture -%}
+{%- capture ic_landslides -%}<path d="M4 14c8 0 12 2 16 7s6 9 10 13 7 6 14 6"/><path d="M14 13c2 4 1 7-2 9"/><path d="M12 22c4 3 6 7 8 12"/><circle cx="23" cy="36" r="1.4"/><circle cx="28" cy="39" r="1.6"/><circle cx="19" cy="39" r="1.2"/><path d="M4 42h40"/>{%- endcapture -%}
+{%- capture ic_lava -%}<path d="M4 42l13-24h6l13 24"/><path d="M17 18c2 2 4 2 6 0"/><path d="M19 20c1 6-3 9-1 14s-2 6-1 8M22 20c2 5 0 8 3 12s1 7 3 10"/><path d="M18 12c-1-3 1-5 0-7M23 11c1-3 3-4 2-7"/><path d="M36 42h8"/>{%- endcapture -%}
+{%- capture ic_glacial-lakes -%}<path d="M3 32l12-20 6 9 5-7 14 18"/><path d="M12 17l3 3 3-3M23 17l3 2"/><ellipse cx="24" cy="38" rx="16" ry="4.5"/><path d="M17 38c2-1 3 1 5 0M26 39c2-1 3 1 5 0"/>{%- endcapture -%}
+{%- capture ic_dunes -%}<path d="M3 38c8-11 14-13 21-6 3 3 6 6 9 6"/><path d="M18 40c7-9 13-10 18-5s5 5 9 5"/><path d="M8 14h14M14 19h18M6 24h10"/><path d="M3 43h42"/>{%- endcapture -%}
+{%- capture ic_gnss -%}<path d="M24 22v20M24 30l-8 12M24 30l8 12"/><path d="M18 22h12l-2-4h-8z"/><path d="M34 6l4 4-3 3-4-4zM31 9l-2 2M38 4l2-2M36 12l3 3"/><path d="M14 10c-2 3-2 6 0 9M10 8c-3 5-3 9 0 13"/>{%- endcapture -%}
+{%- capture ic_uav -%}<rect x="19" y="21" width="10" height="7" rx="2"/><path d="M19 22l-7-6M29 22l7-6M19 27l-7 6M29 27l7 6"/><ellipse cx="11" cy="15" rx="5" ry="1.5"/><ellipse cx="37" cy="15" rx="5" ry="1.5"/><ellipse cx="11" cy="34" rx="5" ry="1.5"/><ellipse cx="37" cy="34" rx="5" ry="1.5"/><circle cx="24" cy="30.5" r="1.4"/>{%- endcapture -%}
+{%- capture ic_datacube -%}<path d="M8 16l16-8 16 8v18l-16 8-16-8z"/><path d="M8 16l16 8 16-8M24 24v18"/><path d="M13.3 18.7v18M18.7 21.3v18M29.3 21.3v18M34.7 18.7v18"/><path d="M8 22l16 8 16-8M8 28l16 8 16-8"/>{%- endcapture -%}
+{%- assign icons = "coconut,rice,forest,drought,clouds,urban-heat,landslides,lava,glacial-lakes,dunes,gnss,uav,datacube" | split: "," -%}
+{%- assign paths = "" | split: "" -%}
+{%- assign paths = paths | push: ic_coconut | push: ic_rice | push: ic_forest | push: ic_drought | push: ic_clouds | push: ic_urban-heat | push: ic_landslides | push: ic_lava | push: ic_glacial-lakes | push: ic_dunes | push: ic_gnss | push: ic_uav | push: ic_datacube -%}
 <style>
-  .apps-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
-  @media (min-width: 768px) { .apps-strip { grid-template-columns: repeat(9, 1fr); } }
-  .apps-strip a { position: relative; display: block; aspect-ratio: 1 / 1; border-radius: .5rem; overflow: hidden;
-                  text-decoration: none; background: #222; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .15s ease, box-shadow .15s ease; }
-  .apps-strip a:hover, .apps-strip a:focus-visible { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(0,0,0,.3); }
-  .apps-strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .apps-strip span { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem .5rem .4rem; color: #fff; font-size: .85rem; font-weight: 600;
-                     background: linear-gradient(transparent, rgba(0,0,0,.75)); line-height: 1.2; }
-  .apps-strip span::before { content: ""; display: block; width: 1.4rem; height: 3px; margin-bottom: .3rem; border-radius: 2px; background: var(--app-color); }
-  .apps-noimg { width: 100%; height: 100%; display: grid; place-items: center; font-size: 2.4rem;
-                background: radial-gradient(circle at 35% 30%, var(--app-color), #14253a 75%); }
-  .apps-credit { font-size: .75rem; opacity: .65; margin-top: .4rem; }
-  @media (prefers-reduced-motion: reduce) { .apps-strip a { transition: none; } .apps-strip a:hover { transform: none; } }
+  .sketch { max-width: 840px; margin: .25rem auto 0; }
+  .sketch-chain, .sketch-tools { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: .15rem 0; }
+  .sketch a, .sketch .sk-item { display: flex; flex-direction: column; align-items: center; width: 62px; color: inherit; text-decoration: none; }
+  .sketch svg.sk-ic { width: 38px; height: 38px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .85; transition: transform .15s ease, opacity .15s; }
+  .sketch a:hover svg.sk-ic, .sketch a:focus-visible svg.sk-ic { transform: rotate(-6deg) scale(1.1); opacity: 1; }
+  .sketch .sk-l { font-size: .68rem; line-height: 1.15; text-align: center; margin-top: .15rem; opacity: .8; }
+  .sketch svg.sk-arrow { width: 16px; height: 38px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; opacity: .45; flex: none; }
+  .sketch-tools { margin-top: .9rem; gap: .2rem 1.4rem; }
+  .sketch-tools .sk-tool { display: flex; align-items: center; gap: .4rem; font-size: .72rem; }
+  .sketch-tools svg.sk-ic { width: 28px; height: 28px; }
+  .sketch-tools b { font-weight: 600; opacity: .85; }
+  .sketch-tools a { display: inline; width: auto; text-decoration: underline; text-decoration-style: dotted; opacity: .75; }
+  @media (prefers-reduced-motion: reduce) { .sketch svg.sk-ic { transition: none; } .sketch a:hover svg.sk-ic { transform: none; } }
 </style>
-<div class="apps-strip">
-  {%- for app in site.data.applications -%}
-    {%- if app.strip == false -%}{%- continue -%}{%- endif %}
-    <a href="{{ app.card | relative_url }}" style="--app-color: {{ app.color }}" title="{{ app.label }}">
-      {%- if app.image %}
-      <img src="{{ app.image | relative_url }}" alt="{{ app.label }}" loading="lazy">
-      {%- else %}
-      <div class="apps-noimg" aria-hidden="true">{{ app.icon }}</div>
-      {%- endif %}
-      <span>{{ app.label }}</span>
-    </a>
-  {%- endfor %}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="sk-rough"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter>
+</svg>
+
+<div class="sketch">
+  <div class="sketch-chain" aria-label="Applications I have worked on">
+    {%- assign chain = site.data.applications | where_exp: "a", "a.strip != false" -%}
+    {%- for app in chain -%}
+      {%- assign i = nil -%}
+      {%- for k in icons -%}{%- if k == app.key -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+      {%- unless forloop.first -%}<svg class="sk-arrow" viewBox="0 0 16 38" aria-hidden="true"><path filter="url(#sk-rough)" d="M1 19c4-2 8 1 13 0M10 15l4 4-4 4"/></svg>{%- endunless -%}
+      {%- if app.card -%}<a href="{{ app.card | relative_url }}" title="{{ app.label }}">{%- else -%}<span class="sk-item">{%- endif -%}
+      {%- if i -%}<svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)">{{ paths[i] }}</g></svg>{%- endif -%}
+      <span class="sk-l">{{ app.label }}</span>
+      {%- if app.card -%}</a>{%- else -%}</span>{%- endif -%}
+    {%- endfor -%}
+  </div>
+
+  <div class="sketch-tools">
+    {%- for t in site.data.toolkit -%}
+      {%- assign i = nil -%}
+      {%- for k in icons -%}{%- if k == t.key -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor %}
+    <span class="sk-tool">
+      {%- if i -%}<svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)">{{ paths[i] }}</g></svg>{%- endif -%}
+      <span><b>{{ t.label }}</b>{% for l in t.links %} · <a href="{{ l.url | relative_url }}">{{ l.text }}</a>{% endfor %}</span>
+    </span>
+    {%- endfor %}
+  </div>
 </div>
-{%- assign credited = site.data.applications | where_exp: "a", "a.credit" -%}
-{%- if credited.size > 0 %}
-<p class="apps-credit">{% for app in credited %}{{ app.label }}: {{ app.credit }}.{% unless forloop.last %} {% endunless %}{% endfor %}</p>
-{%- endif %}

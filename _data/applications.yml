@@ -1,4 +1,6 @@
-# Applications strip on the Research page and map legend (_includes/research/applications.html).
+# Applications chain on the Research page (_includes/research/applications.html, drawn icons keyed by `key`)
+# and colours/emoji for the hidden study sites map. Order here = order in the chain.
+# A key without a drawn icon in applications.html shows its label only.
 # key   : used by _data/study_sites.yml (app: ...)
 # image : must live under /assets/img/
 # credit: only needed for images that are not your own figures
@@ -67,3 +69,7 @@
   # Save it as assets/img/projects/app-glacial-lake.jpg, then uncomment the two lines below.
   # image: /assets/img/projects/app-glacial-lake.jpg
   # credit: "Imja Tsho, Nepal. NASA Earth Observatory image by Jesse Allen (EO-1 ALI), public domain"
+- key: dunes
+  label: Dunes
+  color: "#d8b26e"
+  card: /talks/   # upcoming; Nanjing stay (2025) is listed on Talks. Point this to a card or note once dunes work has one.
