@@ -1,7 +1,0 @@
-# Earth observation data & methods. Plain list, no levels. Order = display order.
-- name: Optical multispectral (Sentinel-2, Landsat, HLS)
-- name: SAR (Sentinel-1)
-- name: Thermal infrared and land surface temperature
-- name: Object-based image analysis (OBIA)
-- name: LiDAR, UAV photogrammetry
-- name: Geodetic surveying, GNSS (licensed geodetic engineer)

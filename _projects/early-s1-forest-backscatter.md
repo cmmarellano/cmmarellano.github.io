@@ -1,5 +1,5 @@
 ---
-name: "Dense vs. sparse forest radar backscatter in Google Earth Engine"
+name: "Multi-temporal analysis of forest radar backscatter"
 image: /assets/img/projects/forest.png
 order: -2
 tools: [Sentinel-1, Google Earth Engine, SAR Time Series, Forests]

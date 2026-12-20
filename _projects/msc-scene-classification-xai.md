@@ -2,7 +2,6 @@
 name: "eXplainable AI (Grad-CAM, LIME) with EuroSAT"
 group: msc
 order: 3
-published: true   # draft
 date: 2022-12-15
 tools: [PyTorch, TensorFlow, Transfer Learning, Grad-CAM, LIME, EuroSAT]
 image: /assets/img/msc/scene-xai/xai-landslide.png

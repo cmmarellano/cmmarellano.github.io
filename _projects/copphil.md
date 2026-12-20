@@ -1,10 +1,10 @@
 ---
-name: "Capacity building and knowledge transfer: Copernicus EO services for the Philippines"
+name: "Capacity building and knowledge transfer: Copernicus EO services"
 image: /assets/img/projects/copphil.png
 group: flagship
 order: 6
 tools: [Copernicus, EO Services, Capacity Building, Curriculum Design, European Space Agency]
-description: "Designing and delivering CopPhil's EO training programme around the Copernicus pilot services: 16 sessions and 11 online courses for 300+ participants from 67+ Philippine institutions."
+description: "Delivered CopPhil's EO training programme around the Copernicus pilot services: 16 sessions and 11 online courses for 300+ participants from 67+ Philippine institutions."
 ---
 
 # Building EO capacity in the Philippines: CopPhil

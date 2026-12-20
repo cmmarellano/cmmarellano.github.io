@@ -1,7 +1,0 @@
-# EO & GIS software. Plain list, no levels. Order = display order.
-- name: Google Earth Engine
-- name: SNAP, ENVI
-- name: QGIS, ArcGIS Pro/Online
-- name: eCognition
-- name: Agisoft Metashape, Pix4D
-# Kept off the page (older work, still true): Tableau; AutoCAD Civil 3D, SketchUp

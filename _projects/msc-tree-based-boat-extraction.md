@@ -2,7 +2,6 @@
 name: "Small boat extraction with morphological trees"
 group: msc
 order: 4
-published: true   # draft
 date: 2023-01-06
 tools: [Max-tree, Attribute Profiles, Mathematical Morphology, SAP, Python]
 image: /assets/img/msc/tree-boats/boats-final.png

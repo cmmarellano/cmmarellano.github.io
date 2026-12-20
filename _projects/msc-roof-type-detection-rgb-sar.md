@@ -2,7 +2,6 @@
 name: "Fine-grained roof detection using Mask-RCNN and Data Fusion"
 group: msc
 order: 1
-published: true   # draft: set to true (or delete this line) after review
 date: 2023-02-26
 tools: [Mask R-CNN, Swin Transformer, MMDetection, Data Fusion, SAR]
 image: /assets/img/msc/roof-detection/prediction-1.png

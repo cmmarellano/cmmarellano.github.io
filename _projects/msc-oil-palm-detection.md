@@ -2,7 +2,6 @@
 name: "Oil palm plantation detection under class imbalance with ResNet and DenseNet"
 group: msc
 order: 2
-published: true   # draft
 date: 2023-01-15
 tools: [PyTorch, ResNet, DenseNet, Transfer Learning, Planet]
 image: /assets/img/msc/oil-palm/samples.png

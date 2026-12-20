@@ -1,13 +1,12 @@
-# Newest first. `logo:` = file in assets/img/orgs/ (transparent PNG, shown 32px tall).
+# Newest first.
 
 - title: Scientist, <br> Universität Salzburg
-  logo: plus.png
   from: 2024
   to: ongoing
   description: |
     Risk, Hazard & Climate Lab, Department of Geoinformatics (Z_GIS)<br>
     - <a href='https://uni-salzburg.elsevierpure.com/en/projects/copphil-eo-service-development-transfer'>CopPhil</a>: EO service development and transfer for the Philippines (ESA, 2024–2025)<br>
-    - HOT: heat periods and surface/water temperature at Lake Neusiedl from thermal satellite data (StartClim, 2024–2025)<br>
+    - <a href='https://uni-salzburg.elsevierpure.com/en/projects/analyse-der-auswirkungen-von-hitzeperioden-auf-die-oberfl%C3%A4chen-un/'>HOT</a>: heat periods and surface/water temperature at Lake Neusiedl from thermal satellite data (StartClim, 2024–2025)<br>
     - <a href='https://uni-salzburg.elsevierpure.com/en/projects/landslide-information-from-earth-observation-to-support-humanitar/'>LEONA</a>: landslide information from EO for humanitarian aid (FFG ASAP, 2024–2027)<br>
     - <a href='https://www.fwf.ac.at/en/research-radar/10.55776/PAT2558525'>MorphEO</a>: big Earth observation for geomorphic mapping and monitoring (FWF, 2026–2028)<br>
     - <a href='https://uni-salzburg.elsevierpure.com/en/projects/controls-of-alpine-lake-shores-dynamics/'>ALP-Shore</a>: controls of alpine lake shore dynamics (2026)<br>
@@ -15,18 +14,16 @@
     Supervisors: Dr. Daniel Hölbling, Dr. Zahra Dabiri
 
 - title: Co-founder, <br> Termatics
-  # logo: termatics.png   # add assets/img/orgs/termatics.png, then remove the leading #
   from: 2023
   to: ongoing
   description: |
     EO thermal analytics startup <a href='https://termatics.com'>Termatics</a><br>
-    - Startup Salzburg (2023–2024)<br>
+    - Startup Salzburg - Factory (2023–2024)<br>
     - ESA BIC Austria (2024–2026)<br>
-    - PROMETHEUS (2024–2026)<br>
-    - TopView (2025–2026)
+    - FFG AI 4 Green - PROMETHEUS (2024–2026)<br>
+    - FFG TiKS - TopView (2025–2026)
 
 - title: MSc., <br> Universität Salzburg & Université Bretagne Sud<br>
-  # logo: ubs.png   # add assets/img/orgs/ubs.png, then remove the leading #
   from: 2021
   to: 2023
   description: |
@@ -35,7 +32,6 @@
     Thesis Supervisors: Dr. Nicolas Courty, Dr. Martin Sudmanns
 
 - title: Microwave Remote Sensing Intern, <br> Technische Universität Wien (TU Wien)<br>
-  # logo: tuwien.png   # add assets/img/orgs/tuwien.png, then remove the leading #
   from: 2022
   to: 2022
   description: |
@@ -43,7 +39,6 @@
     Supervisors: Dr. Wolfgang Wagner, Dr. Mariette Vreugdenhil
 
 - title: University Researcher, <br>University of the Philippines
-  # logo: upd.png   # add assets/img/orgs/upd.png, then remove the leading #
   from: 2017
   to: 2021
   description: |
@@ -59,7 +54,6 @@
   description: "Geodetic Engineer Professional Regulation Commission (PRC) - October 2017 Licensure Examinations"
 
 - title: GIS Intern, <br>Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)
-  logo: giz.svg
   from: 2016
   to: 2017
   description: |
@@ -67,7 +61,6 @@
     Supervisor: Engr. Mari Trix Estomata
 
 - title: BSc., <br>University of the Philippines Diliman
-  # logo: upd.png   # add assets/img/orgs/upd.png, then remove the leading #
   from: 2012
   to: 2017
   description: |

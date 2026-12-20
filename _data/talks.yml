@@ -48,7 +48,7 @@
   title: "International School on Drone and VR for Volcano-Tectonic Studies at Etna"
   event: "Univ. Milano-Bicocca & INGV Osservatorio Etneo"
   place: "Nicolosi, Sicily"
-  note: /notes/etna-drone-vr-school
+  note: /notes/school-etna-drone-vr
 
 - date: 2026-09-10
   end: 2026-09-24
@@ -160,7 +160,7 @@
   title: "I.E.C.T. Hermann Hauser Summer School on Entrepreneurship"
   event: "GIN Austria fellow, pitching Termatics"
   place: "Tyrol"
-  note: /notes/iect-summer-school-entrepreneurship
+  note: /notes/school-iect-entrepreneurship
   check: "CV says Innsbruck, organizer says Wattens."
 
 - date: 2023-05-29
@@ -169,7 +169,7 @@
   title: "HDCRS Summer School 2023: High Performance and Disruptive Computing in Remote Sensing"
   event: "IEEE GRSS HDCRS & University of Iceland"
   place: "Reykjavík"
-  note: /notes/hdcrs-summer-school-2023
+  note: /notes/school-hdcrs-reykjavik
 
 - date: 2022-06-28
   end: 2022-07-05
@@ -177,7 +177,7 @@
   title: "GI Salzburg Summer School: multi-sensor Earth observation in practice"
   event: "Z_GIS, Universität Salzburg"
   place: "Salzburg"
-  note: /notes/gi-salzburg-summer-school-2022
+  note: /notes/school-gi-salzburg
 
 - date: 2022-04-06
   end: 2022-04-08
@@ -185,7 +185,7 @@
   title: "International Spring School on Visualization: Maps, Culture & Diversity"
   event: "Palacký University Olomouc"
   place: "Olomouc"
-  note: /notes/iss-visualization-olomouc-2022
+  note: /notes/school-visualization-olomouc
   check: "Online or on site?"
 
 - date: 2022-03-03
@@ -194,7 +194,7 @@
   title: "IEEE Winter School on Advances in Deep Learning for Multimedia Signal Processing"
   event: "IEEE"
   place: "Surat, India"
-  note: /notes/ieee-winter-school-deep-learning
+  note: /notes/school-ieee-deep-learning
   check: "Online?"
 
 - date: 2019-11-14

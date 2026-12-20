@@ -2,7 +2,6 @@
 name: "GPU image processing with PyCUDA"
 group: msc
 order: 6
-published: true   # draft
 date: 2022-12-01
 tools: [CUDA, PyCUDA, HPC, Apache Sedona, Python]
 #image: https://upload.wikimedia.org/wikipedia/commons/b/b9/Nvidia_CUDA_Logo.jpg   # PyCUDA has no logo of its own; NVIDIA CUDA logo (Wikimedia Commons)

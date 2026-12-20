@@ -2,7 +2,6 @@
 name: "Hyperspectral dimensionality reduction and spectral unmixing"
 group: msc
 order: 5
-published: true   # draft
 date: 2022-10-20
 tools: [Hyperspectral, PCA, Spectral Unmixing, AVIRIS, scikit-learn]
 image: /assets/img/msc/hyperspectral/unmixing-abundances.png

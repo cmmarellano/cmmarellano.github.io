@@ -2,7 +2,7 @@
   Projects page, overriding the portfolYOU default.
   Sections come from front matter in _projects/*.md:
     group: flagship  -> large cards, sorted by `order`
-    group: msc       -> MSc deep learning cards, sorted by `order` (section hidden while empty)
+    group: msc       -> "MSc work" cards, sorted by `order` (section hidden while empty)
     anything else    -> "Earlier work" cards, sorted by `order` (no order = after, by filename)
   Hide a project without deleting it: `published: false`.
 {%- endcomment -%}
@@ -12,40 +12,38 @@
 
 <div class="mt-5 mx-3">
   <p class="lead">
-    My work brings together Earth observation, deep learning and an interest in understanding physical processes through data.
+    My work brings together EO, deep learning, and an interest in understanding physical processes through data.
     I like to build: take a practical question, test which methods could answer it, and work through what the results actually tell us.
-    So far that has meant diffusion models for cloud inpainting, explainable machine learning for landslide susceptibility,
-    land surface temperature calibration, and now spatio-temporal models that follow geomorphic objects through time.
-    Across these, I look at how models behave alongside the environmental processes they describe.
+    Across the applications, I look at how models behave alongside the environmental processes they describe. 🌍
   </p>
   <p class="text-muted">
-    Publications:
+    Publications 📑:
     <a href="https://uni-salzburg.elsevierpure.com/en/persons/carla-mae-arellano/publications/">PURE</a> ·
     <a href="https://scholar.google.com/citations?user=ZWnIKy4AAAAJ">Google Scholar</a> ·
     <a href="https://orcid.org/0009-0009-6648-964X">ORCID</a>.
-    Talks and teaching are on <a href="{{ '/talks/' | relative_url }}">Talks</a>.
-    Let's connect on <a href="https://www.linkedin.com/in/carla-mae-arellano-83658aa6/">LinkedIn</a>!
+    Talks and teaching are on <a href="{{ '/talks/' | relative_url }}">Talks</a> 📚.
+    Let's connect on <a href="https://www.linkedin.com/in/carla-mae-arellano-83658aa6/">LinkedIn</a>! <i class="fab fa-linkedin"></i>
   </p>
 </div>
 
 <h2 class="mx-3 mt-4">Current and flagship work</h2>
-<div class="card-columns m-3">
+<div class="row m-2">
   {% for project in flagships %}
-    {% include projects/local-card.html %}
+    <div class="col-lg-4 col-md-6 mb-3">{% include projects/local-card.html %}</div>
   {% endfor %}
 </div>
 
 {% if msc_work.size > 0 %}
-<h2 class="mx-3 mt-5">MSc deep learning work</h2>
-<div class="card-columns m-3">
+<h2 class="mx-3 mt-5">MSc work</h2>
+<div class="row m-2">
   {% for project in msc_work %}
-    {% include projects/local-card.html %}
+    <div class="col-lg-4 col-md-6 mb-3">{% include projects/local-card.html %}</div>
   {% endfor %}
 </div>
 {% endif %}
 
 <h2 class="mx-3 mt-5">Earlier work</h2>
-<p class="text-muted mx-3">BSc thesis, GIS and data visualization projects from before my PhD.</p>
+<p class="text-muted mx-3">Radar and optical mapping in the Philippines, my BSc thesis, and GIS projects.</p>
 {%- assign earlier = "" | split: "" -%}
 {%- for project in site.projects -%}
   {%- unless project.group == "flagship" or project.group == "msc" -%}
@@ -53,8 +51,8 @@
   {%- endunless -%}
 {%- endfor -%}
 {%- assign earlier = earlier | sort: "order", "last" %}
-<div class="card-columns m-3">
+<div class="row m-2">
   {% for project in earlier %}
-    {% include projects/local-card.html %}
+    <div class="col-lg-4 col-md-6 mb-3">{% include projects/local-card.html %}</div>
   {% endfor %}
 </div>
