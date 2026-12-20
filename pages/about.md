@@ -18,7 +18,7 @@ I currently work on deep learning for satellite image time series (SITS) focusin
 
 - Spatio-temporal SITS
 - Multimodal EO: optical, radar, and thermal
-- Geomorphic, natural hazard, and environmental monitoring
+- Geomorphic processes, environment, and natural hazards
 - EO foundation models and how to evaluate them
 - Explainable AI
 
@@ -32,7 +32,7 @@ I currently work on deep learning for satellite image time series (SITS) focusin
 
 ### Beyond research
 
-After our master's in the [Copernicus Master in Digital Earth](https://master-cde.eu/), I am co-founding [Termatics](https://termatics.com) with [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). We are putting our problem-solving skills and our interest in thermal satellite data and methods into helping cities map heat, developed through projects funded by the Austrian Research Promotion Agency (FFG) and support from Startup Salzburg and ESA BIC Austria.
+After our master's in the [Copernicus Master in Digital Earth](https://master-cde.eu/), I am co-founding [Termatics](https://termatics.com) with [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). We are putting our problem-solving skills and our interest in thermal satellite data + methods into helping cities map heat, developed through projects funded by the Austrian Research Promotion Agency (FFG) and support from Startup Salzburg and ESA BIC Austria.
 
 Outside work I like food 🍜 and the outdoors 🌲🌋!
 
