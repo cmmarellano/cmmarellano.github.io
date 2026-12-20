@@ -1,0 +1,20 @@
+{%- assign p = include.p -%}
+{%- if p.doi -%}{%- assign link = p.doi | prepend: "https://doi.org/" -%}{%- else -%}{%- assign link = p.url -%}{%- endif -%}
+<li>
+  <span class="wl-type">{{ p.type }}</span>
+  {% if link %}<a class="wl-title" href="{{ link }}">{{ p.title }}</a>{% else %}<span class="wl-title">{{ p.title }}</span>{% endif %}<br>
+  <span class="wl-meta">
+    {%- for a in p.authors -%}
+      {%- if a contains "Arellano" -%}<b>{{ a }}</b>{%- else -%}{{ a }}{%- endif -%}{%- unless forloop.last -%}, {% endunless -%}
+    {%- endfor -%}.
+    {% if p.venue %}<i>{{ p.venue }}</i>, {% endif %}{{ p.date | slice: 0, 4 }}{% if p.status %} ({{ p.status }}){% endif %}.
+  </span>
+  <span class="wl-links">
+    {%- if p.pdf %} <a href="{{ p.pdf }}">pdf</a>{% endif -%}
+    {%- if p.code %} <a href="{{ p.code }}">code</a>{% endif -%}
+    {%- if p.data %} <a href="{{ p.data }}">data</a>{% endif -%}
+    {%- if p.slides %} <a href="{{ p.slides }}">slides</a>{% endif -%}
+    {%- if p.poster %} <a href="{{ p.poster }}">poster</a>{% endif -%}
+    {%- if p.note %} <a href="{{ p.note | relative_url }}">{% if p.note contains "/projects/" %}project{% else %}note{% endif %}</a>{% endif -%}
+  </span>
+</li>
