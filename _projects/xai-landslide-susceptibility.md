@@ -1,6 +1,6 @@
 ---
 name: "Explainable AI for landslide susceptibility"
-image: /assets/img/projects/xai-lsm-susceptibility.jpg
+image: /assets/img/projects/xai-lsm-shap-importance.jpg
 group: flagship
 order: 2
 tools: [Explainable AI, SHAP, Random Forest, Sentinel-2, Landslides, Humanitarian Response]
