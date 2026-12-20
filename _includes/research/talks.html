@@ -17,7 +17,7 @@
       <span class="wl-date">{{ t.date | date: "%b" }}</span>
       {% if t.url %}<a class="wl-title" href="{{ t.url }}">{{ t.title }}</a>{% elsif t.note %}<a class="wl-title" href="{{ t.note | relative_url }}">{{ t.title }}</a>{% else %}<span class="wl-title">{{ t.title }}</span>{% endif %}
       {%- if include.show_kind and t.kind %} <span class="wl-type">{{ t.kind }}</span>{% endif %}<br>
-      <span class="wl-date"></span><span class="wl-meta">{% if t.event and t.event != "" %}{{ t.event }}{% if t.place and t.place != "" %}, {% endif %}{% endif %}{% if t.place and t.place != "" %}{{ t.place }}{% endif %}{% if t.end %} · {{ t.date | date: "%-d %b" }}–{{ t.end | date: "%-d %b" }}{% endif %}</span>
+      <span class="wl-date"></span><span class="wl-meta">{% if t.event and t.event != "" %}{{ t.event }}{% if t.place and t.place != "" %}, {% endif %}{% endif %}{% if t.place and t.place != "" %}{{ t.place }}{% endif %}{% if t.range %} · {{ t.range }}{% elsif t.end %} · {{ t.date | date: "%-d %b" }}–{{ t.end | date: "%-d %b" }}{% endif %}</span>
       <span class="wl-links">
         {%- if t.slides %} <a href="{{ t.slides }}">slides</a>{% endif -%}
         {%- if t.poster %} <a href="{{ t.poster }}">poster</a>{% endif -%}

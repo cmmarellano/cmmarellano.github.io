@@ -1,25 +1,28 @@
 ---
-name: "Thermal analytics from space and air"
+name: "Thermal EO Analytics"
 image: /assets/img/projects/thermal-datacube.jpg
 group: flagship
-order: 4
-tools: [Thermal EO, HLS, Deep Learning, Airborne Thermography, LVM]
-description: "Urban heat products with Termatics: an hourly Austrian thermal data cube, emissivity-corrected airborne thermal maps, and drone–satellite calibration."
+order: 3
+tools: [Thermal EO, Sentinel-HLS, Datacube, Deep Learning, Large Vision Models, Emissivity]
+description: "With Termatics: a gap-free hourly LST data cube for Austrian cities, emissivity-corrected city-scale thermal mapping with large vision models, and drone–satellite thermal calibration."
 external_url:
 ---
 
-# Thermal analytics with Termatics
+# Thermal EO Analytics
 
 **Co-founder, [Termatics](https://termatics.com), 2023 to present**, with my colleagues Max and Jose.
 
-Cities need temperature information that is continuous in time and correct at roof scale. These are the applications we work on:
-
-- **TopView: Austrian thermal data cube** (FFG TIKS, 2025–2026). Sparse Harmonized Landsat Sentinel-2 (HLS) observations become a gap-free, *hourly* LST cube for eight Austrian cities, reconstructed with deep learning and validated against Landsat, geostationary and polar sensors, and airborne thermal data (e.g. Graz RMSE 1.8 °C). It feeds heat hotspot detection, UHI characterisation, greening prioritisation and energy planning. Explore it at [topview.termatics.com](https://topview.termatics.com).
-- **PROMETHEUS: emissivity-corrected airborne thermography** (FFG, with Z_GIS, HTflux and the City of Klagenfurt). About 1,600 expert-labelled rooftops fine-tune a large vision model that maps roof materials over 170 km² of Klagenfurt. Materials become per-roof emissivity, which fixes the large cold bias of metal roofs in standard LST pipelines. The layer goes into Klagenfurt's digital twin.
-- **Drone2Sat:** matching drone thermal flights with Landsat, Sentinel-2 and Sentinel-3 SLSTR overpasses for cross-scale calibration.
+## TopView: Austrian thermal data cube (FFG, 2025–2026)
+Sparse Harmonized Landsat Sentinel-2 (HLS) thermal observations become a gap-free, hourly LST data cube for eight Austrian cities through deep learning reconstruction, validated against satellites, airborne thermal and in-situ data. Viewer: [topview.termatics.com](https://topview.termatics.com).
 
 ![TopView poster, AGIT 2026](/assets/img/projects/topview-agit2026-poster.jpg)
-*TopView: Austrian Thermal Data Cube for Urban Heat Island Analysis (Gomez, Aragon, Arellano), AGIT 2026.*
 
-![Roof material map of Klagenfurt from the fine-tuned vision model](/assets/img/projects/prometheus-roof-materials.jpg)
-*PROMETHEUS: per-roof material classes in Klagenfurt, the basis for the emissivity layer (AGIT 2026 talk).*
+## PROMETHEUS: emissivity-corrected thermal mapping (FFG, 2024–2026)
+Very-high-resolution airborne thermography gets roof temperatures wrong when emissivity is assumed uniform; metal roofs can appear tens of degrees too cold. Expert-labelled roofs fine-tune a large vision model that classifies roof materials across Klagenfurt; materials map to emissivity, and the GRAZ method produces calibrated city-scale LST for the city's digital twin.
+
+![PROMETHEUS workflow: RGB, thermal, land cover, atmospheric and in-situ inputs, LVM fine-tuning for material classification, emissivity merge and city-scale LST](/assets/img/projects/prometheus-workflow.jpg)
+
+## Drone2Sat: drone–satellite thermal calibration (ESA BIC Austria, 2024–2026)
+Combining in-situ thermal sensors, drone mapping and satellite thermal data for calibrated thermal maps, with PV plant monitoring as the first use case.
+
+![Drone2Sat: in-situ sensors, drone mapping and satellite mapping combined for calibrated thermal maps](/assets/img/projects/drone2sat.jpg)

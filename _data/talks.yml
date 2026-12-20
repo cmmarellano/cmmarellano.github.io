@@ -3,6 +3,7 @@
 # Fields
 #   date:   YYYY-MM-DD start date (YYYY-MM-01 if you only know the month)
 #   end:    optional YYYY-MM-DD for multi-day items
+#   range:  optional text shown instead of the day range (e.g. "Nov 2024 – Aug 2025")
 #   kind:   talk | poster | lecture | workshop | school | fieldwork | stay | organizing | event
 #             talk/poster             -> "Talks & presentations"
 #             lecture/workshop        -> "Teaching & lectures"
@@ -72,10 +73,10 @@
 
 - date: 2026-06-23
   kind: talk
-  title: "GeoMonitorAT, 1st network meeting: Large mass movements in the Alps"
-  event: "GeoMonitorAT – 1. Fachnetzwerktreffen „Große Massenbewegungen in den Alpen“"
+  title: "EO-based landslide information for humanitarian response"
+  event: "GeoMonitorAT – 1st network meeting „Große Massenbewegungen in den Alpen“"
   place: ""
-  check: "Your talk title and city."
+  check: "City?"
 
 - date: 2026-05-04
   kind: poster
@@ -119,9 +120,32 @@
   title: "Building Earth Observation Capacity in the Philippines: Lessons from CopPhil"
   event: "ESA Living Planet Symposium 2025"
   place: "Vienna"
-  check: "Event is my guess from the dates (23–27 June 2025). Please confirm."
+  poster: https://copphil.philsa.gov.ph/wp-content/uploads/2025/06/ESALPS_Copphil_Poster_120x150-1.pdf
+
+- date: 2025-06-01
+  kind: talk
+  title: "City Scale Thermal Analytics"
+  event: "Pitch, Austrian Leadership Programs (ALPS) 2025"
+  place: "Salzburg"
+  check: "Exact date?"
+
+- date: 2024-11-01
+  end: 2025-08-31
+  range: "Nov 2024 – Aug 2025"
+  kind: lecture
+  title: "CopPhil trainings on Copernicus EO services"
+  event: "Trainer and facilitator, on site and online (CopPhil Digital Campus)"
+  place: "Philippines & online"
+  url: https://courses.copphil.philsa.gov.ph/
 
 # ---------- 2024 ----------
+- date: 2024-10-24
+  kind: talk
+  title: "3D City Scale Thermal Intelligence for Energy Efficiency of Buildings"
+  event: "Pitch, 8th FACTORY+ Investors Lounge, Salzburg Chamber of Commerce"
+  place: "Salzburg"
+  url: https://www.startup-salzburg.at/factory_investors_lounge/
+
 - date: 2024-06-01
   kind: talk
   title: "Satellite thermography applications and thermal analytics services"
@@ -139,12 +163,13 @@
   note: /notes/iect-summer-school-entrepreneurship
   check: "CV says Innsbruck, organizer says Wattens."
 
-- date: 2023-06-01
-  kind: school-unconfirmed   # hidden until confirmed: set back to "school"
-  title: "HDCRS Summer School 2023 (High Performance and Disruptive Computing in Remote Sensing)"
-  event: "IEEE GRSS HDCRS"
-  place: ""
-  check: "Guess from your HDCRS2023 repo. Confirm you attended, plus date and place."
+- date: 2023-05-29
+  end: 2023-06-01
+  kind: school
+  title: "HDCRS Summer School 2023: High Performance and Disruptive Computing in Remote Sensing"
+  event: "IEEE GRSS HDCRS & University of Iceland"
+  place: "Reykjavík"
+  note: /notes/hdcrs-summer-school-2023
 
 - date: 2022-06-28
   end: 2022-07-05

@@ -2,7 +2,7 @@
 name: "MSc thesis: diffusion models for cloud removal"
 group: msc
 order: 0
-tools: [Diffusion Models, PyTorch, Inpainting, VENµS]
+tools: [Diffusion Models, PyTorch, Inpainting, SEN2VENµS]
 image: /assets/img/msc/cloud-inpainting/card-clouds.jpg
 description: "Cloud removal as image inpainting with a conditional diffusion model, trained on Perlin-noise simulated clouds over SEN2VENµS patches."
 external_url: /projects/msc-thesis-cloud-inpainting

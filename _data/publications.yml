@@ -21,10 +21,12 @@
 - date: 2027-02-09
   title: "Thermal Evolution of Recent Lava Flows on the Reykjanes Peninsula from Landsat LST"
   authors: [C. M. Arellano, D. Hölbling, J. Engblom]
+  venue: "International Workshop on High-resolution Thermal EO 2027, Frascati"
   type: poster
   status: submitted
+  url: https://thermal2027.esa.int/
   selected: true
-  check: "Which conference? Update status/venue once accepted. Strong candidate for a note (1st author, PhD/MorphEO)."
+  check: "Update status once accepted."
 
 - date: 2026-10-29
   title: "Which Geo-Auxiliary Information Improves Landslide Segmentation? A Systematic Study Using a Residual Dual-Branch SegFormer"

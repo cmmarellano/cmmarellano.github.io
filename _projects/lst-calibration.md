@@ -1,23 +1,28 @@
 ---
 name: "Land surface temperature"
-image: /assets/img/projects/lst-neusiedlersee-landsat.jpg
+image: /assets/img/projects/hot-neusiedlersee-lst.jpg
 group: flagship
-order: 3
-tools: [LST, Landsat 8, Emissivity, Calibration, Thermal IR]
-description: "Computing and calibrating LST from thermal satellite data"
+order: 2
+tools: [LST, Landsat 8, ECOSTRESS, Emissivity, Calibration, Lava Flows]
+description: "Computing and calibrating LST from thermal satellite data: heatwave impacts at Neusiedler See, and the thermal evolution of lava flows in Iceland."
 ---
-<!-- CHECK(Carla): confirm the HOT project name/funder and your role, and the lava flow site (MorphEO_lava_surfacetemp). -->
 
 # Land surface temperature: computation and calibration
 
-Most of my thermal work comes down to one question: how close is the LST we compute from a satellite to the real surface temperature, and what does it take to close the gap? Emissivity, atmospheric correction, sensor resolution, revisit time and clouds all decide that.
+How close is the LST computed from a satellite to the real surface temperature, and what does it take to close the gap? Emissivity, atmospheric correction, sensor resolution, revisit time and clouds all decide that.
 
-**HOT: heatwaves at Neusiedler See – Seewinkel (Z_GIS).** With V. Streifeneder, Z. Dabiri and D. Hölbling, we analysed how heatwaves (Kysely days, 1982–2024) affect surface and water temperature in the region, using Landsat 8 LST at 30 m and Sentinel-2 vegetation indices. On average, protected areas stayed about 10 °C cooler at the surface than non-protected land. The work also showed the limits of single-overpass LST: daytime-only values, missing pixels, striping and sparse revisits. Presented at the 25th Austrian Klimatag (Innsbruck, 2025).
-HOT- Analyse der Auswirkungen von Hitzeperioden auf die Oberflächen- und Wassertemperatur in der Region Neusiedler See - Seewinkel mit thermischen Satellitendaten
+## HOT: heatwaves at Neusiedler See – Seewinkel (StartClim 2024–2025)
+*HOT – Analyse der Auswirkungen von Hitzeperioden auf die Oberflächen- und Wassertemperatur in der Region Neusiedler See – Seewinkel mit thermischen Satellitendaten.* With V. Streifeneder, Z. Dabiri and D. Hölbling (Z_GIS), we analysed how heatwaves (1982–2024) affect surface and water temperature, using Landsat 8 and ECOSTRESS LST and Sentinel-2 vegetation indices. Protected areas stayed about 10 °C cooler at the surface than non-protected land. Presented at the 25th Austrian Klimatag (Innsbruck, 2025).
 
-![Landsat 8 LST over Neusiedler See during a July 2022 heatwave](/assets/img/projects/lst-neusiedlersee-landsat.jpg)
-*Landsat 8 land surface temperature (30 m), Neusiedler See, July 2022.*
+![Neusiedler See: Google imagery and Landsat 8 LST, July 2022](/assets/img/projects/hot-neusiedlersee-lst.jpg)
 
-**Related:** gap-free hourly LST and emissivity correction at Termatics (see [Thermal analytics](/projects/termatics)).
+![ECOSTRESS LST before and after processing, 19 June 2025](/assets/img/projects/hot-ecostress-lst.jpg)
+*ECOSTRESS ECOL2T, raw vs. processed LST, 19 June 2025.*
 
-**Next: thermal LST for lava flows** - (ongoing) volcanic surfaces, where emissivity, sub-pixel hot spots and saturation make LST a bit more challenging, and where the thermal signal helps delineate and track active lava flows through time.
+Gap-free hourly LST for cities is part of [Thermal EO Analytics](/projects/termatics).
+
+## Thermal evolution of lava flows, Reykjanes Peninsula (ongoing)
+Lava flows from the 2021–2025 eruptions at Fagradalsfjall and Sundhnúkur. During emplacement, temperatures and sub-pixel variability are poorly captured by standard LST products; after emplacement, the lava–terrain temperature difference reflects residual heat as well as albedo, emissivity and thermal inertia. Using multi-temporal flow delineations from EO to define flow units and emplacement zones, I compare LST inside each unit with nearby non-lava terrain for every acquisition: how large the difference is, how it decays with time since emplacement, whether zones of different ages stay distinguishable, and how this varies between eruption episodes. Submitted to the [ESA International Workshop on High-resolution Thermal EO 2027](https://thermal2027.esa.int/) (Frascati).
+
+![Litli-Hrútur lava field, Landsat 8 LST during and after the 2023 eruption, with mean LST time series](/assets/img/projects/lava-flow-lst-reykjanes.jpg)
+*Litli-Hrútur (eruption 10 Jul – 5 Aug 2023): Landsat 8 LST during the eruption (18 Jul) and five weeks after (11 Sep), and mean LST across the flow outline 2015–2026.*

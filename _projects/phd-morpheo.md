@@ -1,26 +1,29 @@
 ---
 name: "Spatio-temporal deep learning for geomorphic features"
-image: /assets/img/projects/phd-landslide-timeseries.jpg
+image: /assets/img/projects/phd-framework-diagram.jpg
 group: flagship
 order: 1
-tools: [Spatio-temporal DL, Sentinel-1/2, Thermal, Landslides]
-description: "Tracking landslides and other geomorphic objects through satellite image time series with instance-aware, multi-modal deep learning."
+tools: [Spatio-temporal DL, Representation Learning, Multimodal SITS, Landslides, Lava Flows]
+description: "Delineating individual geomorphic objects in satellite image time series and keeping their identity as they grow, change or disappear."
 ---
-<!-- TODO(Carla): confirm title, start year, university/group, supervisors, funding. Figure is a baseline patch result from MorphEO_PhD/results. -->
 
-# Spatio-temporal deep learning for geomorphic monitoring
+# Geomorphic object delineation and temporal identity in EO time series
 
 **PhD research** *(ongoing)*
 
-![Sentinel-2 time series over a landslide in Itogon, Philippines, with reference outline (red) and a static U-Net ConvLSTM prediction (blue)](/assets/img/projects/phd-landslide-timeseries.jpg)
-*Itogon, Philippines, 2018–2019: reference landslide (red) vs. a static baseline prediction (blue) across a Sentinel-2 time series. Clouds come and go; the object should keep its identity.*
+![Raster-to-object framework: multimodal satellite image time series, feature encoder, learned object and change features, object decoder, and linked time-indexed object polygons](/assets/img/projects/phd-framework-diagram.jpg)
 
-Geomorphic features such as landslides, lava flows and erosion scars change shape, merge and disappear over time. Most EO deep learning segments each image on its own, which loses the identity of the object. My PhD asks:
+Landslides, lava flows and glacial lakes change in shape, extent and activity. Mapping them separately on each date says little about continuity: is this the same landslide that reactivated, or a new one next to it?
 
-1. How can instance-based spatio-temporal models preserve geomorphic object identity across satellite image time series?
-2. How does integrating optical, radar and thermal EO make delineation more robust?
-3. How well do these models transfer across geomorphic processes and regions?
+I am building a raster-to-object deep learning framework for evolving objects observed irregularly and across sensors:
 
-**Current work:** benchmarking on Sen12Landslides (Sentinel-1/2 landslide time series) and a lava surface temperature time series study.
+- **Input:** multimodal satellite image time series (optical, radar, thermal).
+- **Model:** a feature encoder learns representations of objects and their change; an object decoder produces object masks plus embeddings that let objects be associated across dates.
+- **Output:** linked, time-indexed object polygons carrying identity, state and uncertainty.
 
-**Outputs:** see Research. <!-- link to the Research page once the other thread adds it -->
+The core question is how learned features and geomorphic constraints can separate change *within* an existing object from the appearance of a *new* one, including under clouds, gaps and ambiguous boundaries. Evaluation covers delineation accuracy, temporal association and robustness across observation conditions.
+
+**Current work:** baselines on Sen12Landslides (Sentinel-1/2 landslide time series) and thermal LST of lava flows on the Reykjanes Peninsula (see [Land surface temperature](/projects/lst-calibration)).
+
+![Sentinel-2 time series over a landslide in Itogon, Philippines](/assets/img/projects/phd-landslide-timeseries.jpg)
+*Baseline result, Itogon (Philippines): reference landslide (red) vs. a static prediction (blue) across a cloudy Sentinel-2 time series.*

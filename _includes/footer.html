@@ -1,0 +1,14 @@
+{%- comment -%}
+Overrides the portfolYOU footer to drop the side "theme portfolYOU" credit (Dec 2026).
+Theme: portfolYOU by Youssef Raafat, MIT license, https://github.com/YoussefRaafatNasry/portfolYOU
+{%- endcomment -%}
+<footer class="mt-auto py-3 text-center">
+
+  <small class="text-muted mb-2">
+    <i class="fas fa-code"></i> with <i class="fas fa-heart"></i>
+    by <strong>{{ site.author.name }}</strong>
+  </small>
+
+  {% include social.html %}
+
+</footer>
