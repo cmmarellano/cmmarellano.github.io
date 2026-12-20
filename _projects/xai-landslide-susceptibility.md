@@ -1,4 +1,6 @@
 ---
+in_notes: true   # listed on Notes, linking to this page
+date: 2026-05-04   # EGU 2026 poster
 name: "Explainable AI for landslide susceptibility"
 image: /assets/img/projects/xai-lsm-shap-importance.jpg
 group: flagship

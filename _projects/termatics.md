@@ -1,4 +1,6 @@
 ---
+in_notes: true   # listed on Notes, linking to this page
+date: 2026-12-20   # last update of this card
 name: "Thermal EO Analytics"
 image: /assets/img/projects/topview.png
 group: flagship

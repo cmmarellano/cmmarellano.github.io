@@ -1,4 +1,6 @@
 ---
+in_notes: true   # listed on Notes, linking to this page
+date: 2023-07-01   # MSc completed (CV 07/2023)
 name: "Stable diffusion model for cloud removal"
 image: /assets/img/msc/cloud-inpainting/reverse-diffusion.png
 group: flagship

@@ -1,4 +1,6 @@
 ---
+in_notes: true   # listed on Notes, linking to this page
+date: 2025-06-23   # ESA Living Planet Symposium poster
 name: "Capacity building and knowledge transfer: Copernicus EO services"
 image: /assets/img/projects/copphil.png
 group: flagship

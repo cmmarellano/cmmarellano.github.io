@@ -1,4 +1,6 @@
 ---
+in_notes: true   # listed on Notes, linking to this page
+date: 2026-12-20   # last update of this card (Reykjanes lava work)
 name: "Land surface temperature (LST)"
 image: /assets/img/projects/hot-neusiedlersee-lst.jpg
 group: flagship
