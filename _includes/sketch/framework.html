@@ -1,0 +1,54 @@
+{%- comment -%}
+  PhD framework as a small sketch chain (About page). Needs sketch/style.html on the page.
+  Mirrors the framework figure on the PhD card (/projects/phd-morpheo).
+{%- endcomment -%}
+<style>
+  .fw { margin-bottom: .6rem; }
+  .fw .sketch-chain a, .fw .sketch-chain .sk-item { width: 84px; }
+  .fw .sk-sub { font-size: .6rem; opacity: .6; text-align: center; line-height: 1.1; }
+  .fw .sk-stack { display: flex; flex-direction: column; align-items: center; gap: 0; }
+  .fw .sk-stack svg.sk-ic { width: 26px; height: 26px; }
+  .fw svg .fillc { fill: currentColor; stroke: none; }
+  .fw svg .dash { stroke-dasharray: 2 3; }
+  .fw svg text { font: 7px sans-serif; fill: currentColor; stroke: none; opacity: .7; }
+</style>
+{%- capture arrow -%}<svg class="sk-arrow" viewBox="0 0 16 38" aria-hidden="true"><path filter="url(#sk-rough)" d="M1 19c4-2 8 1 13 0M10 15l4 4-4 4"/></svg>{%- endcapture -%}
+<div class="sketch fw">
+  <p class="sk-title">PhD framework (proposed)</p>
+  <div class="sketch-chain" aria-label="PhD framework: from geomorphic features in satellite image time series to linked objects through time">
+    <a class="sk-item no-underline" href="{{ '/projects/phd-morpheo' | relative_url }}" title="Geomorphic features">
+      <span class="sk-stack">
+        <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M4 14c8 0 12 2 16 7s6 9 10 13 7 6 14 6"/><path d="M14 13c2 4 1 7-2 9"/><circle cx="23" cy="36" r="1.4"/><circle cx="28" cy="39" r="1.6"/><path d="M4 42h40"/></g></svg>
+        <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M4 42l13-24h6l13 24"/><path d="M17 18c2 2 4 2 6 0"/><path d="M19 20c1 6-3 9-1 14s-2 6-1 8M22 20c2 5 0 8 3 12s1 7 3 10"/><path d="M18 12c-1-3 1-5 0-7M23 11c1-3 3-4 2-7"/></g></svg>
+        <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M3 32l12-20 6 9 5-7 14 18"/><ellipse cx="24" cy="38" rx="16" ry="4.5"/><path d="M17 38c2-1 3 1 5 0M26 39c2-1 3 1 5 0"/></g></svg>
+      </span>
+      <span class="sk-l">geomorphic features</span>
+    </a>
+    {{ arrow }}
+    <span class="sk-item">
+      <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><rect x="17" y="5" width="24" height="24" rx="1"/><rect x="12" y="10" width="24" height="24" rx="1"/><rect x="7" y="15" width="24" height="24" rx="1"/><path d="M14 27c0-5 5-7 8-5s6 2 5 6-5 6-8 5-5-2-5-6z"/><path d="M38 34l4 6M42 40h-4" class="dash"/></g></svg>
+      <span class="sk-l">multimodal image time series</span>
+      <span class="sk-sub">optical · radar · thermal</span>
+    </span>
+    {{ arrow }}
+    <span class="sk-item">
+      <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M6 7l36 10v14L6 41z"/><path d="M14 18v12M22 20v8M30 22v4" class="dash"/></g></svg>
+      <span class="sk-l">feature encoder</span>
+    </span>
+    {{ arrow }}
+    <span class="sk-item">
+      <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M8 4v36h36"/><circle class="fillc" cx="17" cy="13" r="1.3"/><circle class="fillc" cx="20" cy="11" r="1.3"/><circle class="fillc" cx="19" cy="15" r="1.3"/><circle class="fillc" cx="33" cy="12" r="1.3"/><circle class="fillc" cx="36" cy="14" r="1.3"/><circle class="fillc" cx="34" cy="16" r="1.3"/><circle class="fillc" cx="18" cy="29" r="1.3"/><circle class="fillc" cx="21" cy="31" r="1.3"/><circle class="fillc" cx="17" cy="33" r="1.3"/><circle class="fillc" cx="33" cy="30" r="1.3"/><circle class="fillc" cx="36" cy="28" r="1.3"/><circle class="fillc" cx="35" cy="32" r="1.3"/></g></svg>
+      <span class="sk-l">object &amp; change features</span>
+    </span>
+    {{ arrow }}
+    <span class="sk-item">
+      <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M6 17l36-10v34L6 31z"/><path d="M18 20v8M26 18v12M34 16v16" class="dash"/></g></svg>
+      <span class="sk-l">object decoder</span>
+    </span>
+    {{ arrow }}
+    <span class="sk-item">
+      <svg class="sk-ic" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#sk-rough)"><path d="M5 30c0-3 3-4 5-3s3 3 1 5-6 1-6-2z"/><path d="M18 26c0-4 4-6 7-4s4 4 2 7-9 2-9-3z"/><path d="M32 22c0-5 6-8 9-5s4 6 2 9-11 3-11-4z"/><path d="M11 29l7-2M27 26l5-3" class="dash"/><text x="5" y="42">t1</text><text x="19" y="42">t2</text><text x="34" y="42">t3</text></g></svg>
+      <span class="sk-l">linked objects through time</span>
+    </span>
+  </div>
+</div>

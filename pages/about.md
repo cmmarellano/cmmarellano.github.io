@@ -5,14 +5,24 @@ permalink: /about/
 weight: 3
 ---
 
-Hi! I'm Carla, a research scientist in AI for Earth Observation at the University of Salzburg, where I work in the [Risk, Hazard & Climate Lab](https://www.plus.ac.at/geoinformatik/research/risk-hazard-climate/team/?lang=en).
+{% include sketch/style.html %}
+<style>
+  .about-hi { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .about-hi .sk-me { cursor: default; }
+  .about-hi p { margin: 0; }
+</style>
+<div class="about-hi">
+<span class="sk-me" aria-hidden="true">{% include sketch/tiny-me.html %}</span>
+<p>Hi! I'm Carla, a research scientist in AI for Earth Observation at the University of Salzburg, where I work in the <a href="https://www.plus.ac.at/geoinformatik/research/risk-hazard-climate/team/?lang=en">Risk, Hazard &amp; Climate Lab</a>.</p>
+</div>
 
 ### What I work on
 
 I currently work on deep learning for satellite image time series (SITS) focusing on evolving geomorphic features: landslides, lava flows, and glacial lakes. The aim is to delineate them as objects and preserve their identity through time so that changes in their extent and state can be measured consistently. Alongside this, I work on other applications: landslides, thermal EO, and Copernicus capacity building; see [Research](/research/).
 
-<img src="{{ '/assets/img/about/morpheo-framework.jpg' | relative_url }}" alt="From landslides, lava flows and glacial lakes in multimodal satellite image time series to linked, time-indexed geomorphic objects" style="width:100%; height:auto; margin: 0.5rem 0 0.25rem;">
-<p class="text-muted small">(Proposed PhD framework) Landslides, lava flows and glacial lakes in multimodal image time series, encoded and decoded into objects that keep their identity through time.</p>
+{% include sketch/framework.html %}
+<!-- Old framework picture (kept in assets/img/about/): <img src="{{ '/assets/img/about/morpheo-framework.jpg' | relative_url }}" alt="PhD framework" style="width:100%"> -->
+<p class="text-muted small text-center">Landslides, lava flows and glacial lakes in multimodal image time series, encoded and decoded into objects that keep their identity through time.</p>
 
 ### Research interests
 

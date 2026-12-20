@@ -10,3 +10,5 @@ Gemfile.lock
 
 # Log Files
 *.log
+# Temporary build-check copies
+_tmp_none/
