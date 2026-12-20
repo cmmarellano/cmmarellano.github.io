@@ -20,7 +20,7 @@
 {%- assign paths = "" | split: "" -%}
 {%- assign paths = paths | push: ic_coconut | push: ic_rice | push: ic_forest | push: ic_drought | push: ic_clouds | push: ic_urban-heat | push: ic_landslides | push: ic_lava | push: ic_glacial-lakes | push: ic_dunes | push: ic_gnss | push: ic_uav | push: ic_datacube -%}
 <style>
-  .sketch { max-width: 840px; margin: .25rem auto 0; }
+  .sketch { max-width: 900px; margin: .25rem auto 0; }
   .sketch-chain, .sketch-tools { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: .15rem 0; }
   .sketch a, .sketch .sk-item { display: flex; flex-direction: column; align-items: center; width: 62px; color: inherit; text-decoration: none; }
   .sketch svg.sk-ic { width: 38px; height: 38px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .85; transition: transform .15s ease, opacity .15s; }
@@ -32,6 +32,22 @@
   .sketch-tools svg.sk-ic { width: 28px; height: 28px; }
   .sketch-tools b { font-weight: 600; opacity: .85; }
   .sketch-tools a { display: inline; width: auto; text-decoration: underline; text-decoration-style: dotted; opacity: .75; }
+  .sk-title { text-align: center; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; opacity: .6; margin: 0 0 .5rem; }
+  .sk-row { display: flex; align-items: flex-end; justify-content: center; gap: .4rem; }
+  .sk-me { flex: none; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; position: relative; }
+  .sk-me svg { width: 46px; height: 62px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .sk-me .hair { fill: currentColor; fill-opacity: .82; stroke: none; }
+  .sk-me .blush { fill: #f4a3a3; stroke: none; opacity: .9; }
+  .sk-me .eye { fill: currentColor; stroke: none; }
+  .sk-me .arm { transform-origin: 13px 44px; transition: transform .25s ease; }
+  .sk-me:hover .arm, .sk-me:focus-visible .arm { transform: rotate(-10deg); }
+  .sk-me:focus { outline: none; }
+  .sk-me:focus-visible { outline: 1px dotted currentColor; }
+  .sk-me .sk-hint { position: absolute; left: 50%; top: -1.1rem; transform: translateX(-50%); font-size: .6rem; white-space: nowrap; opacity: 0; transition: opacity .2s; }
+  .sk-me:hover .sk-hint, .sk-me:focus-visible .sk-hint { opacity: .7; }
+  .sk-fieldlog { margin-top: 1rem; }
+  @media (max-width: 767px) { .sk-row { flex-direction: column; align-items: center; } }
+  @media (prefers-reduced-motion: reduce) { .sk-me .arm { transition: none; } }
   @media (prefers-reduced-motion: reduce) { .sketch svg.sk-ic { transition: none; } .sketch a:hover svg.sk-ic { transform: none; } }
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -39,6 +55,23 @@
 </svg>
 
 <div class="sketch">
+  <p class="sk-title">Application areas covered</p>
+  <div class="sk-row">
+  {%- comment -%} Tiny me. Click opens the field log (study sites map). Remove this <button> to drop it. {%- endcomment %}
+  <button type="button" class="sk-me" id="sk-me" aria-expanded="false" aria-controls="sk-fieldlog" title="Field log: where these were mapped">
+    <span class="sk-hint">field log?</span>
+    <svg viewBox="0 0 46 62" aria-hidden="true"><g filter="url(#sk-rough)">
+      <path class="hair" d="M13 40c-2-8-2-17 0-23 2-6 6-9 10-9s8 3 10 9c2 6 2 15 0 23l-3-1c1-6 1-12 0-16-3 1-6 0-8-3-2 3-6 4-8 3-1 4-1 10 0 16z"/>
+      <ellipse cx="23" cy="22" rx="8" ry="9"/>
+      <circle class="eye" cx="19.6" cy="23" r="1.1"/><circle class="eye" cx="26.4" cy="23" r="1.1"/>
+      <circle class="blush" cx="17.6" cy="26.2" r="1.7"/><circle class="blush" cx="28.4" cy="26.2" r="1.7"/>
+      <path d="M22 28.2q1 .9 2 0"/>
+      <path d="M17 33c3 2.5 9 2.5 12 0"/>
+      <path d="M12 61c0-10 2-17 7-21M34 61c0-10-2-17-7-21"/>
+      <path d="M21 39l2 4 2-4"/>
+      <g class="arm"><path d="M15 43c-3-1-6-4-7-8"/><circle cx="8" cy="33.5" r="1.8"/><path d="M8.6 35.5L6.4 25M6.4 25l-.4-2"/></g>
+    </g></svg>
+  </button>
   <div class="sketch-chain" aria-label="Applications I have worked on">
     {%- assign chain = site.data.applications | where_exp: "a", "a.strip != false" -%}
     {%- for app in chain -%}
@@ -51,6 +84,7 @@
       {%- if app.card -%}</a>{%- else -%}</span>{%- endif -%}
     {%- endfor -%}
   </div>
+  </div>
 
   <div class="sketch-tools">
     {%- for t in site.data.toolkit -%}
@@ -62,4 +96,18 @@
     </span>
     {%- endfor %}
   </div>
+  <div class="sk-fieldlog" id="sk-fieldlog" hidden>{% include research/study-map.html %}</div>
 </div>
+<script>
+(function () {
+  var b = document.getElementById("sk-me"), box = document.getElementById("sk-fieldlog");
+  if (!b || !box) return;
+  b.addEventListener("click", function () {
+    var open = box.hidden;
+    box.hidden = !open;
+    b.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open && window.initStudyMap) window.initStudyMap();
+  });
+})();
+</script>
+

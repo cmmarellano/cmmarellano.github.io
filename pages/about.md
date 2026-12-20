@@ -5,7 +5,7 @@ permalink: /about/
 weight: 3
 ---
 
-*Mabuhay!* I'm Carla, a research scientist in AI for Earth Observation at the [Department of Geoinformatics (Z_GIS)](https://www.plus.ac.at/geoinformatik/?lang=en), University of Salzburg, where I work in the [Risk, Hazard & Climate Lab](https://www.plus.ac.at/geoinformatik/research/risk-hazard-climate/team/?lang=en).
+Hi! I'm Carla, a research scientist in AI for Earth Observation at the University of Salzburg, where I work in the [Risk, Hazard & Climate Lab](https://www.plus.ac.at/geoinformatik/research/risk-hazard-climate/team/?lang=en).
 
 ### What I work on
 
@@ -18,7 +18,7 @@ I currently work on deep learning for satellite image time series (SITS) focusin
 
 - Spatio-temporal SITS
 - Multimodal EO: optical, radar, and thermal
-- Geomorphic and natural hazard monitoring
+- Geomorphic, natural hazard, and environmental monitoring
 - EO foundation models and how to evaluate them
 - Explainable AI
 
@@ -32,9 +32,9 @@ I currently work on deep learning for satellite image time series (SITS) focusin
 
 ### Beyond research
 
-After our master's in the [Copernicus Master in Digital Earth](https://master-cde.eu/), I co-founded [Termatics](https://termatics.com) with [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). We put our problem-solving skills and our interest in thermal satellite data and methods into helping cities map heat, developed through projects funded by the Austrian Research Promotion Agency (FFG) and support from Startup Salzburg and ESA BIC Austria.
+After our master's in the [Copernicus Master in Digital Earth](https://master-cde.eu/), I am co-founding [Termatics](https://termatics.com) with [Max](https://maxaragon.com/) and [Jose](https://jegomezg.github.io/portfolio/). We are putting our problem-solving skills and our interest in thermal satellite data and methods into helping cities map heat, developed through projects funded by the Austrian Research Promotion Agency (FFG) and support from Startup Salzburg and ESA BIC Austria.
 
-Outside work I like travelling ✈️, food 🍜 and the outdoors 🌲, mostly hiking 🥾 and biking 🚴‍♀️.
+Outside work I like food 🍜 and the outdoors 🌲🌋!
 
 [CV](/cv/) · [ORCID](https://orcid.org/0009-0009-6648-964X) · [PURE](https://uni-salzburg.elsevierpure.com/en/persons/carla-mae-arellano/)
 

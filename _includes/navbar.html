@@ -1,0 +1,102 @@
+{%- comment -%}
+  Overrides the portfolYOU navbar (Dec 2026): sticky on scroll, plus two tiny pixel cats walking along the bottom.
+  Remove the <div class="nav-cats"> block to drop the cats. Theme: portfolYOU by Youssef Raafat, MIT license.
+{%- endcomment -%}
+<style>
+  .navbar-themed { position: sticky; top: 0; z-index: 1030; padding-bottom: 20px; }
+  [data-theme="light"] .navbar-themed { background-color: #fff; }
+  [data-theme="dark"] .navbar-themed { background-color: #17191a; }
+  .nav-cats { position: absolute; left: .5rem; right: .5rem; bottom: 1px; height: 18px; pointer-events: none; overflow: hidden; }
+  .nav-cat { position: absolute; bottom: 0; width: 32px; height: 18px; animation: catwalk 22s linear infinite; }
+  .nav-cat > span { display: block; width: 100%; height: 100%; animation: catface 22s linear infinite; }
+  .nav-cat svg { width: 32px; height: 18px; display: block; }
+  .nav-cat svg rect { fill: var(--cat); }
+  .nav-cat svg rect.ce { fill: #f6d743; }
+  .nav-cat .la { animation: catlegs .5s steps(1) infinite; }
+  .nav-cat .lb { animation: catlegs .5s steps(1) infinite reverse; }
+  .nav-cat.a { left: 0; --cat: #3b3f45; }
+  [data-theme="dark"] .nav-cat.a { --cat: #c9ced6; }
+  .nav-cat.b { right: 0; left: auto; animation-name: catwalkb; --cat: #d98a3a; }
+  .nav-cat.b > span { animation-name: catfaceb; }
+  .nav-heart { position: absolute; left: calc(50% - 4px); bottom: 12px; width: 8px; height: 7px; opacity: 0; animation: catheart 22s linear infinite; }
+  .nav-heart rect { fill: #e5566b; }
+  @keyframes catwalk  { 0% { left: 0; } 45% { left: calc(50% - 31px); } 47%, 50% { left: calc(50% - 40px); } 95%, 100% { left: 0; } }
+  @keyframes catwalkb { 0% { right: 0; } 45% { right: calc(50% - 31px); } 47%, 50% { right: calc(50% - 40px); } 95%, 100% { right: 0; } }
+  @keyframes catface  { 0%, 44.9% { transform: none; } 45.5% { transform: translateY(-4px); } 46.5% { transform: none; } 47%, 96.9% { transform: scaleX(-1); } 97%, 100% { transform: none; } }
+  @keyframes catfaceb { 0%, 44.9% { transform: scaleX(-1); } 45.5% { transform: scaleX(-1) translateY(-4px); } 46.5% { transform: scaleX(-1); } 47%, 96.9% { transform: none; } 97%, 100% { transform: scaleX(-1); } }
+  @keyframes catlegs  { 0% { opacity: 1; } 50% { opacity: 0; } }
+  @keyframes catheart { 0%, 45% { opacity: 0; transform: none; } 46% { opacity: 1; } 53% { opacity: 0; transform: translateY(-8px); } 100% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .nav-cat, .nav-cat > span, .nav-cat .la, .nav-cat .lb, .nav-heart { animation: none; }
+    .nav-cat .lb { opacity: 0; }
+    .nav-cat.b > span { transform: scaleX(-1); }
+  }
+</style>
+<nav class="navbar navbar-expand-lg navbar-themed">
+
+  <a class="navbar-brand" href="{{ site.baseurl }}/"><h5><b>{{ site.title }}</b></h5></a>
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <i class="fas fa-1x fa-bars text-themed"></i>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    <div class="navbar-nav ml-auto">
+
+      {%- assign html_pages = site.html_pages | sort: 'weight' -%}
+      {%- assign filtered_pages = "" | split: "" -%}
+
+      {%- for html_page in html_pages -%} 
+
+        {%- assign exclude = false -%}
+
+        {%- for exclude_path in site.nav_exclude -%}
+
+          {%- if exclude_path == html_page.path -%}
+            {%- assign exclude = true -%}
+            {%- break -%}
+          {%- elsif exclude_path contains '**' -%}
+            {%- assign match = exclude_path | remove: '**' -%}
+            {%- if html_page.path contains match -%}
+              {%- assign exclude = true -%}
+              {%- break -%}
+            {%- endif -%}
+          {%- endif -%}
+
+        {%- endfor -%}
+
+        {%- unless exclude -%}
+          {%- assign filtered_pages = filtered_pages | push: html_page -%}
+        {%- endunless -%}
+
+      {%- endfor -%}
+
+      {% for html_page in filtered_pages %}  
+
+        {%- if page.url contains html_page.url -%}
+          {%- assign active_status = "active" -%}
+        {%- else -%}
+          {%- assign active_status = "" -%}
+        {%- endif -%}
+
+        {%- if html_page.external_url -%}
+          {%- assign url = html_page.external_url -%}
+        {%- else -%}
+          {%- assign url = html_page.url | relative_url -%}
+        {%- endif -%}
+
+        <a class="nav-item nav-link {{ active_status }}" href="{{ url }}">{{ html_page.title }}</a>
+
+      {% endfor %}
+
+      <span id="theme-toggler" class="nav-item nav-link" role="button" onclick="toggleTheme()"></span>
+    </div>
+  </div>
+
+  <div class="nav-cats" aria-hidden="true">
+    <div class="nav-cat a"><span><svg viewBox="0 0 16 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="11" y="0" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="11" y="1" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="13" y="1" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect class="ce" x="12" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="13" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><g class="la"><rect x="2" y="7" width="1" height="1"/><rect x="3" y="7" width="1" height="1"/><rect x="5" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="14" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/></g><g class="lb"><rect x="3" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="9" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/></g></svg></span></div>
+    <svg class="nav-heart" viewBox="0 0 7 6" shape-rendering="crispEdges"><rect x="1" y="0" width="2" height="1"/><rect x="4" y="0" width="2" height="1"/><rect x="0" y="1" width="7" height="2"/><rect x="1" y="3" width="5" height="1"/><rect x="2" y="4" width="3" height="1"/><rect x="3" y="5" width="1" height="1"/></svg>
+    <div class="nav-cat b"><span><svg viewBox="0 0 16 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="11" y="0" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="11" y="1" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="13" y="1" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect class="ce" x="12" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="13" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><g class="la"><rect x="2" y="7" width="1" height="1"/><rect x="3" y="7" width="1" height="1"/><rect x="5" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="14" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/></g><g class="lb"><rect x="3" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="9" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/></g></svg></span></div>
+  </div>
+
+</nav>

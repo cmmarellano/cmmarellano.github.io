@@ -4,13 +4,13 @@
 - key: gnss
   label: GNSS
   links:
-    - { text: "forest field survey", url: /projects/early-s1-forest-backscatter }
+    - { text: "forest surveying", url: /projects/early-s1-forest-backscatter }
 - key: uav
   label: UAV
   links:
-    - { text: "Iceland fieldwork", url: "/projects/phd-morpheo#uav-fieldwork" }
+    - { text: "Iceland", url: "/projects/phd-morpheo#uav-fieldwork" }
     - { text: "Drone2Sat", url: "/projects/termatics#drone2sat-dronesatellite-thermal-calibration-esa-bic-austria-20242026" }
-    - { text: "Etna school", url: /notes/school-etna-drone-vr }
+    - { text: "Mt. Etna", url: /notes/school-etna-drone-vr }
 - key: datacube
   label: Datacube
   links:

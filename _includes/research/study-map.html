@@ -7,7 +7,7 @@
       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <style>
   .qmap-wrap { position: relative; }
-  #qmap { height: 440px; border-radius: .6rem; overflow: hidden; background: #0b1220; }
+  #qmap { height: 360px; border-radius: .6rem; overflow: hidden; background: #0b1220; }
   #qmap .leaflet-tile-pane { filter: saturate(.85) brightness(.8) contrast(1.05); }
   .qmap-wrap::after { content: ""; position: absolute; inset: 0; border-radius: .6rem; pointer-events: none; z-index: 500;
     background: repeating-linear-gradient(0deg, rgba(0,0,0,.07) 0 1px, transparent 1px 3px);
@@ -66,8 +66,10 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
-(function () {
+window.initStudyMap = function () {
+  if (window.initStudyMap.done) { return; }
   if (!window.L) return;
+  window.initStudyMap.done = true;
   var BASE = {{ site.baseurl | jsonify }};
   var APPS = {};
   {{ site.data.applications | jsonify }}.forEach(function (a) { APPS[a.key] = a; });
@@ -186,5 +188,7 @@
 
   update();
   home();
-})();
+};
+// Shown directly on the page (not inside the hidden field log): start right away.
+if (document.getElementById("qmap") && document.getElementById("qmap").offsetParent !== null) window.initStudyMap();
 </script>

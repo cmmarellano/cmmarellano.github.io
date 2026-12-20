@@ -10,17 +10,22 @@
 {%- assign flagships = site.projects | where: "group", "flagship" | sort: "order" -%}
 {%- assign msc_work  = site.projects | where: "group", "msc" | sort: "order" -%}
 
+<style>
+  .rs-intro { font-size: 1rem; }
+  .rs-links { font-size: .85rem; }
+  .rs-links .fab { font-size: .85em; }
+</style>
 <div class="mt-5 mx-3">
-  <p class="lead">
+  <p class="rs-intro">
     My work brings together EO, deep learning, and an interest in understanding physical processes through data.
     I like to build: take a practical question, test which methods could answer it, and work through what the results actually tell us.
     Across the applications, I look at how models behave alongside the environmental processes they describe. 🌍
   </p>
-  <p class="text-muted">
+  <p class="text-muted rs-links">
     Publications 📑 are on <a href="{{ '/publications/' | relative_url }}">Publications</a>,
     <a href="https://uni-salzburg.elsevierpure.com/en/persons/carla-mae-arellano/publications/">PURE</a> ·
     <a href="https://scholar.google.com/citations?user=ZWnIKy4AAAAJ">Google Scholar</a> ·
-    <a href="https://orcid.org/0009-0009-6648-964X">ORCID</a>.
+    <a href="https://orcid.org/0009-0009-6648-964X">ORCID</a>.<br>
     Talks and teaching are on <a href="{{ '/talks/' | relative_url }}">Talks</a> 📚.
     Let's connect on <a href="https://www.linkedin.com/in/carla-mae-arellano-83658aa6/">LinkedIn</a>! <i class="fab fa-linkedin"></i>
   </p>
