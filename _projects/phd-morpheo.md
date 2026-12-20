@@ -13,7 +13,7 @@ description: "Delineating individual geomorphic objects in satellite image time 
 
 ![Raster-to-object framework: multimodal satellite image time series, feature encoder, learned object and change features, object decoder, and linked time-indexed object polygons](/assets/img/projects/phd-framework-diagram.jpg)
 
-Landslides, lava flows and glacial lakes change in shape, extent and activity. Mapping them separately on each date says little about continuity: is this the same landslide that reactivated, or a new one next to it?
+Landslides, lava flows, and glacial lakes change in shape, extent and activity. Mapping them separately on each date says little about continuity: is this the same landslide that reactivated, or a new one next to it?
 
 I am building a raster-to-object deep learning framework for evolving objects observed irregularly and across sensors:
 
@@ -23,7 +23,5 @@ I am building a raster-to-object deep learning framework for evolving objects ob
 
 The core question is how learned features and geomorphic constraints can separate change *within* an existing object from the appearance of a *new* one, including under clouds, gaps and ambiguous boundaries. Evaluation covers delineation accuracy, temporal association and robustness across observation conditions.
 
-**Current work:** baselines on Sen12Landslides (Sentinel-1/2 landslide time series) and thermal LST of lava flows on the Reykjanes Peninsula (see [Land surface temperature](/projects/lst-calibration)).
+**Current work:** baselines on Sen12Landslides (Sentinel-1/2 landslide time series) and (2nd application) thermal LST of lava flows on the Reykjanes Peninsula (see [Land surface temperature](/projects/lst-calibration)).
 
-![Sentinel-2 time series over a landslide in Itogon, Philippines](/assets/img/projects/phd-landslide-timeseries.jpg)
-*Baseline result, Itogon (Philippines): reference landslide (red) vs. a static prediction (blue) across a cloudy Sentinel-2 time series.*

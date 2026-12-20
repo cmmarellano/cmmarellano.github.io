@@ -1,5 +1,5 @@
 ---
-name: "Correlation of radar soil moisture and leaf area index (LAI) for humanitarian insight"
+name: "Correlation of radar backscatter, soil moisture, and leaf area index (LAI) for drought monitoring"
 image: /assets/img/projects/rossihni-soil-moisture-anomalies.jpg
 group: msc
 order: 8

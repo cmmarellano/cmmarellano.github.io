@@ -1,5 +1,5 @@
 ---
-name: "Coconut fractional cover from Landsat 8 with MTMF"
+name: "Coconut fractional cover from Landsat 8 with Mixture-Tuned Matched Filtering"
 image: /assets/img/projects/bsc-mtmf-coconut.jpg
 order: 0
 tools: [Landsat 8, Spectral Unmixing, MTMF, LiDAR, ENVI]
@@ -8,7 +8,7 @@ description: "BSc thesis (2017): sub-pixel coconut cover estimation with Mixture
 
 # Coconut fractional cover estimation using MTMF of a Landsat image
 
-**BSc thesis in Geodetic Engineering, University of the Philippines Diliman, 2017** · with Joanne T. Diaz · Adviser: Dr. Ariel C. Blanco
+**BSc thesis in Geodetic Engineering, University of the Philippines Diliman, 2017** · with J. Diaz · Adviser: Dr. Ariel C. Blanco
 
 ![MTMF output over Mati City with coconut validation grid](/assets/img/projects/bsc-mtmf-coconut.jpg)
 

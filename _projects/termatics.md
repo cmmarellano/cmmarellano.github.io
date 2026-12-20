@@ -4,7 +4,7 @@ image: /assets/img/projects/thermal-datacube.jpg
 group: flagship
 order: 3
 tools: [Thermal EO, Sentinel-HLS, Datacube, Deep Learning, Large Vision Models, Emissivity]
-description: "With Termatics: a gap-free hourly LST data cube for Austrian cities, emissivity-corrected city-scale thermal mapping with large vision models, and drone–satellite thermal calibration."
+description: "Technical work on: a gap-free hourly LST data cube for Austrian cities, emissivity-corrected city-scale thermal mapping with large vision models, and drone–satellite thermal calibration."
 external_url:
 ---
 

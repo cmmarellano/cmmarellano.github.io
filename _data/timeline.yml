@@ -1,7 +1,7 @@
 # Newest first. `logo:` = file in assets/img/orgs/ (transparent PNG, shown 32px tall).
 
 - title: Scientist, <br> Universität Salzburg
-  # logo: plus.png
+  logo: plus.png
   from: 2024
   to: ongoing
   description: |
@@ -15,7 +15,7 @@
     Supervisors: Dr. Daniel Hölbling, Dr. Zahra Dabiri
 
 - title: Co-founder, <br> Termatics
-  # logo: termatics.png
+  # logo: termatics.png   # add assets/img/orgs/termatics.png, then remove the leading #
   from: 2023
   to: ongoing
   description: |
@@ -26,7 +26,7 @@
     - TopView (2025–2026)
 
 - title: MSc., <br> Universität Salzburg & Université Bretagne Sud<br>
-  # logo: ubs.png   # Salzburg logo is on the Scientist entry
+  # logo: ubs.png   # add assets/img/orgs/ubs.png, then remove the leading #
   from: 2021
   to: 2023
   description: |
@@ -35,7 +35,7 @@
     Thesis Supervisors: Dr. Nicolas Courty, Dr. Martin Sudmanns
 
 - title: Microwave Remote Sensing Intern, <br> Technische Universität Wien (TU Wien)<br>
-  # logo: tuwien.png
+  # logo: tuwien.png   # add assets/img/orgs/tuwien.png, then remove the leading #
   from: 2022
   to: 2022
   description: |
@@ -43,7 +43,7 @@
     Supervisors: Dr. Wolfgang Wagner, Dr. Mariette Vreugdenhil
 
 - title: University Researcher, <br>University of the Philippines
-  # logo: upd.png
+  # logo: upd.png   # add assets/img/orgs/upd.png, then remove the leading #
   from: 2017
   to: 2021
   description: |
@@ -59,7 +59,7 @@
   description: "Geodetic Engineer Professional Regulation Commission (PRC) - October 2017 Licensure Examinations"
 
 - title: GIS Intern, <br>Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)
-  # logo: giz.png
+  logo: giz.svg
   from: 2016
   to: 2017
   description: |
@@ -67,7 +67,7 @@
     Supervisor: Engr. Mari Trix Estomata
 
 - title: BSc., <br>University of the Philippines Diliman
-  # logo: upd.png
+  # logo: upd.png   # add assets/img/orgs/upd.png, then remove the leading #
   from: 2012
   to: 2017
   description: |

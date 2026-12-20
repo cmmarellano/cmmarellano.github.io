@@ -13,7 +13,7 @@ description: "Treating cloud removal as image inpainting with a conditional diff
 **MSc thesis** (Université Bretagne Sud and Universität Salzburg, 2023)
 Supervisors: Dr. Nicolas Courty, Dr. Martin Sudmanns
 
-Clouds hide parts of most optical satellite images. I framed cloud removal as image inpainting and used a conditional diffusion model, which is good at filling masked regions while keeping edges and textures.
+Clouds hide parts of most optical satellite images. I framed cloud removal as image inpainting and used a conditional diffusion model which is good at filling masked regions while keeping edges and textures.
 
 - Simulated clouds with Perlin noise over cloud-free satellite images and generated matching cloud masks.
 - Trained and evaluated the conditional diffusion model on the original and the simulated datasets.
