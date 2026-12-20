@@ -1,6 +1,6 @@
 ---
 name: "Thermal EO Analytics"
-image: /assets/img/projects/thermal-datacube.jpg
+image: /assets/img/projects/topview.png
 group: flagship
 order: 3
 tools: [Thermal EO, Sentinel-HLS, Datacube, Deep Learning, Large Vision Models, Emissivity]
