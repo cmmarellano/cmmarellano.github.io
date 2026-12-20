@@ -1,0 +1,190 @@
+{%- comment -%}
+  Interactive study sites map. Sites: _data/study_sites.yml, colours/icons: _data/applications.yml.
+  Leaflet 1.9.4 from unpkg; satellite basemap from Esri World Imagery.
+  Markers open the matching Research card. Explored sites are remembered in localStorage (this browser only).
+{%- endcomment -%}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+  .qmap-wrap { position: relative; }
+  #qmap { height: 440px; border-radius: .6rem; overflow: hidden; background: #0b1220; }
+  #qmap .leaflet-tile-pane { filter: saturate(.85) brightness(.8) contrast(1.05); }
+  .qmap-wrap::after { content: ""; position: absolute; inset: 0; border-radius: .6rem; pointer-events: none; z-index: 500;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,.07) 0 1px, transparent 1px 3px);
+    box-shadow: inset 0 0 60px rgba(0,0,0,.55); }
+  .qhud { position: absolute; z-index: 800; color: #e8f1ff; background: rgba(8,14,28,.78); border: 1px solid rgba(120,200,255,.35);
+    border-radius: .4rem; font: 12px/1.35 SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .03em; padding: .45rem .6rem; }
+  .qhud-top { top: .6rem; left: .6rem; min-width: 12.5rem; }
+  .qhud-top b { color: #7fe3ff; }
+  .qbar { height: 6px; margin-top: .35rem; border-radius: 3px; background: rgba(255,255,255,.15); overflow: hidden; }
+  .qbar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #36d1ff, #a6ff6b); transition: width .4s ease; }
+  .qhud-bottom { bottom: .6rem; left: .6rem; max-width: calc(100% - 1.2rem); }
+  .qhud-bottom .qtarget { color: #ffd166; }
+  .qhud-ctrl { top: .6rem; right: .6rem; display: flex; gap: .3rem; padding: .3rem; }
+  .qhud-ctrl button { font: inherit; color: #e8f1ff; background: rgba(255,255,255,.08); border: 1px solid rgba(120,200,255,.35);
+    border-radius: .3rem; padding: .15rem .5rem; cursor: pointer; }
+  .qhud-ctrl button:hover, .qhud-ctrl button:focus-visible { background: rgba(127,227,255,.25); outline: none; }
+  .qpin { position: relative; width: 34px; height: 34px; }
+  .qpin .d { position: absolute; inset: 5px; transform: rotate(45deg); border-radius: 5px; background: rgba(8,14,28,.85);
+    border: 2px solid var(--c); box-shadow: 0 0 10px var(--c); }
+  .qpin .e { position: absolute; inset: 0; display: grid; place-items: center; font-size: 15px; }
+  .qpin .p { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--c); opacity: 0; animation: qpulse 2.4s ease-out infinite; }
+  .qpin.done .d { background: var(--c); }
+  .qpin.done::after { content: "✓"; position: absolute; right: -3px; top: -4px; width: 14px; height: 14px; border-radius: 50%;
+    background: #a6ff6b; color: #0b1220; font: bold 10px/14px sans-serif; text-align: center; }
+  .qpin.done .p { animation: none; }
+  @keyframes qpulse { 0% { transform: scale(.6); opacity: .8; } 100% { transform: scale(1.6); opacity: 0; } }
+  .qpop .leaflet-popup-content-wrapper { background: #0e1729; color: #e8f1ff; border: 1px solid rgba(120,200,255,.35); border-radius: .5rem; }
+  .qpop .leaflet-popup-tip { background: #0e1729; }
+  .qpop .leaflet-popup-content { margin: .6rem .7rem; width: 230px !important; }
+  .qpop img { width: 100%; height: 92px; object-fit: cover; border-radius: .3rem; margin-bottom: .4rem; }
+  .qpop .k { font: 11px SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: .06em; }
+  .qpop h4 { font-size: .95rem; margin: .15rem 0 .2rem; color: #fff; }
+  .qpop p { margin: 0 0 .45rem; font-size: .82rem; opacity: .85; }
+  .qpop a.go { color: #7fe3ff; font-weight: 600; }
+  .qlegend { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem; }
+  .qlegend button { font-size: .8rem; border: 1px solid rgba(127,127,127,.45); background: transparent; color: inherit;
+    border-radius: 1rem; padding: .1rem .6rem; cursor: pointer; }
+  .qlegend button i { display: inline-block; width: .6rem; height: .6rem; transform: rotate(45deg); margin-right: .35rem; border-radius: 1px; }
+  .qlegend button.off { opacity: .4; text-decoration: line-through; }
+  @media (max-width: 576px) { #qmap { height: 380px; } .qhud-bottom { font-size: 11px; } }
+  @media (prefers-reduced-motion: reduce) { .qpin .p { animation: none; } .qbar i { transition: none; } }
+</style>
+
+<div class="qmap-wrap">
+  <div id="qmap" role="region" aria-label="Map of study sites"></div>
+  <div class="qhud qhud-top">STUDY SITES · explored <b id="qcount">0</b>/<span id="qtotal">0</span><div class="qbar"><i id="qbar"></i></div></div>
+  <div class="qhud qhud-ctrl">
+    <button type="button" id="qprev" title="Previous site (Shift+←)">◀</button>
+    <button type="button" id="qnext" title="Next site (Shift+→)">▶</button>
+    <button type="button" id="qhome" title="Show all sites">⌂</button>
+  </div>
+  <div class="qhud qhud-bottom" id="qstatus">▶ to fly through the sites in time order, or pick a marker</div>
+</div>
+<div class="qlegend" id="qlegend"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(function () {
+  if (!window.L) return;
+  var BASE = {{ site.baseurl | jsonify }};
+  var APPS = {};
+  {{ site.data.applications | jsonify }}.forEach(function (a) { APPS[a.key] = a; });
+  var SITES = {{ site.data.study_sites | jsonify }}.slice().sort(function (a, b) { return a.year - b.year; });
+  var KEY = "studySitesExplored";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var seen = {};
+  try { seen = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function url(p) { return /^https?:/.test(p) ? p : BASE + p; }
+  function fmt(v, pos, neg) { return Math.abs(v).toFixed(2) + "° " + (v >= 0 ? pos : neg); }
+
+  var map = L.map("qmap", { zoomControl: false, worldCopyJump: true, minZoom: 2, scrollWheelZoom: false, zoomSnap: 0.5 });
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 17,
+    attribution: "Imagery &copy; Esri, Maxar, Earthstar Geographics, GIS User Community"
+  }).addTo(map);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 17, opacity: 0.7
+  }).addTo(map);
+  L.control.zoom({ position: "bottomright" }).addTo(map);
+  map.on("focus", function () { map.scrollWheelZoom.enable(); });
+  map.on("blur", function () { map.scrollWheelZoom.disable(); });
+
+  function icon(site) {
+    var a = APPS[site.app] || {};
+    return L.divIcon({
+      className: "", iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -14],
+      html: '<div class="qpin' + (seen[site.name] ? " done" : "") + '" style="--c:' + esc(a.color || "#7fe3ff") + '">' +
+            '<span class="p"></span><span class="d"></span><span class="e">' + esc(a.icon || "•") + "</span></div>"
+    });
+  }
+
+  var markers = [], current = -1, hidden = {};
+  SITES.forEach(function (s, i) {
+    var a = APPS[s.app] || {};
+    var html = '<div>' + (a.image ? '<img src="' + esc(url(a.image)) + '" alt="">' : "") +
+      '<div class="k" style="color:' + esc(a.color) + '">' + esc(a.icon) + " " + esc(a.label) + " · " + esc(s.year) + "</div>" +
+      "<h4>" + esc(s.name) + "</h4><p>" + esc(s.country) + " · " + esc(s.what) + "</p>" +
+      '<a class="go" href="' + esc(url(s.card)) + '">Open card →</a></div>';
+    var m = L.marker([s.lat, s.lon], { icon: icon(s), title: s.name, keyboard: true })
+      .bindPopup(html, { className: "qpop", maxWidth: 260 })
+      .addTo(map);
+    m.on("click", function () { visit(i, false); });
+    markers.push(m);
+  });
+
+  function update() {
+    var n = SITES.filter(function (s) { return seen[s.name]; }).length;
+    document.getElementById("qcount").textContent = n;
+    document.getElementById("qtotal").textContent = SITES.length;
+    document.getElementById("qbar").style.width = (100 * n / SITES.length) + "%";
+  }
+
+  function visit(i, fly) {
+    current = i;
+    var s = SITES[i], a = APPS[s.app] || {};
+    if (!seen[s.name]) {
+      seen[s.name] = 1;
+      try { localStorage.setItem(KEY, JSON.stringify(seen)); } catch (e) {}
+      markers[i].setIcon(icon(s));
+      update();
+    }
+    document.getElementById("qstatus").innerHTML =
+      '<span class="qtarget">' + esc(a.icon) + " " + esc(s.name) + "</span> · " +
+      fmt(s.lat, "N", "S") + ", " + fmt(s.lon, "E", "W") + " · " + esc(s.year);
+    if (fly) {
+      var z = Math.max(map.getZoom(), 7);
+      if (reduce) map.setView([s.lat, s.lon], z); else map.flyTo([s.lat, s.lon], z, { duration: 1.6 });
+      map.once("moveend", function () { markers[i].openPopup(); });
+    }
+  }
+
+  function step(d) {
+    var n = SITES.length, i = current;
+    for (var k = 0; k < n; k++) {
+      i = (i + d + n) % n;
+      if (!hidden[SITES[i].app]) return visit(i, true);
+    }
+  }
+  function home() {
+    var pts = SITES.filter(function (s) { return !hidden[s.app]; }).map(function (s) { return [s.lat, s.lon]; });
+    if (pts.length) map.fitBounds(pts, { padding: [50, 50], maxZoom: 6, animate: !reduce });
+  }
+
+  document.getElementById("qnext").addEventListener("click", function () { step(1); });
+  document.getElementById("qprev").addEventListener("click", function () { step(-1); });
+  document.getElementById("qhome").addEventListener("click", function () { map.closePopup(); home(); });
+  map.getContainer().addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight" && e.shiftKey) { step(1); e.preventDefault(); }
+    if (e.key === "ArrowLeft" && e.shiftKey) { step(-1); e.preventDefault(); }
+  });
+
+  var legend = document.getElementById("qlegend"), used = [];
+  SITES.forEach(function (s) { if (used.indexOf(s.app) < 0) used.push(s.app); });
+  used.forEach(function (key) {
+    var a = APPS[key] || { label: key, color: "#7fe3ff" };
+    var b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("aria-pressed", "true");
+    var dot = document.createElement("i"); dot.style.background = a.color;
+    b.appendChild(dot); b.appendChild(document.createTextNode(a.label));
+    b.addEventListener("click", function () {
+      hidden[key] = !hidden[key];
+      b.classList.toggle("off", !!hidden[key]);
+      b.setAttribute("aria-pressed", hidden[key] ? "false" : "true");
+      SITES.forEach(function (s, i) {
+        if (s.app !== key) return;
+        if (hidden[key]) map.removeLayer(markers[i]); else markers[i].addTo(map);
+      });
+    });
+    legend.appendChild(b);
+  });
+
+  update();
+  home();
+})();
+</script>

@@ -1,0 +1,69 @@
+# Applications strip on the Research page and map legend (_includes/research/applications.html).
+# key   : used by _data/study_sites.yml (app: ...)
+# image : must live under /assets/img/
+# credit: only needed for images that are not your own figures
+- key: coconut
+  label: Coconut
+  icon: "🥥"
+  color: "#c08a4a"
+  image: /assets/img/projects/bsc-mtmf-coconut.jpg
+  card: /projects/early-bsc-thesis-mtmf
+- key: rice
+  label: Rice
+  icon: "🌾"
+  color: "#e0c341"
+  image: /assets/img/projects/mapalay-rice-bataan.jpg
+  card: /projects/early-mapalay-rice-mapping
+- key: forest
+  label: Forest
+  icon: "🌳"
+  color: "#3fae5a"
+  image: /assets/img/projects/s1-forest-ngp-trees.jpg
+  card: /projects/early-s1-forest-backscatter
+- key: drought
+  label: Drought
+  icon: "💧"
+  color: "#d9772b"
+  image: /assets/img/projects/rossihni-soil-moisture-anomalies.jpg
+  card: /projects/msc-internship-rossihni
+- key: clouds
+  label: Clouds
+  icon: "☁️"
+  color: "#9fb4c7"
+  image: /assets/img/msc/cloud-inpainting/card-clouds.jpg
+  card: /projects/msc-thesis-cloud-inpainting
+- key: urban-heat
+  label: Urban heat
+  icon: "🔥"
+  color: "#e5483b"
+  image: /assets/img/projects/prometheus-thermal-flight.jpg
+  card: /projects/termatics
+- key: heatwave
+  label: Heatwaves
+  icon: "🌡️"
+  color: "#f29e38"
+  strip: false        # map legend only, not in the strip
+  card: /projects/lst-calibration
+- key: landslides
+  label: Landslides
+  icon: "⛰️"
+  color: "#a0663c"
+  image: /assets/img/projects/xai-lsm-malawi.jpg
+  card: /projects/xai-landslide-susceptibility
+- key: lava
+  label: Lava flows
+  icon: "🌋"
+  color: "#ff5a1f"
+  image: /assets/img/projects/lava-flow-lst-reykjanes.jpg
+  card: /projects/lst-calibration
+- key: glacial-lakes
+  label: Glacial lakes
+  icon: "🧊"
+  color: "#5ec8e5"
+  card: /projects/phd-morpheo
+  # TODO(Carla): no image yet, so the tile shows a plain colour block. Suggested open image:
+  # "Imja Tsho, Nepal" (NASA Earth Observatory, Jesse Allen, EO-1 ALI, public domain):
+  # https://commons.wikimedia.org/wiki/File:Imja_Tsho,_Nepal.jpg
+  # Save it as assets/img/projects/app-glacial-lake.jpg, then uncomment the two lines below.
+  # image: /assets/img/projects/app-glacial-lake.jpg
+  # credit: "Imja Tsho, Nepal. NASA Earth Observatory image by Jesse Allen (EO-1 ALI), public domain"

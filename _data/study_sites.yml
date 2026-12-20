@@ -1,0 +1,115 @@
+# Study sites shown on the Research map (_includes/research/study-map.html).
+# One entry per site. Add a site: copy a block, set real coordinates (decimal degrees),
+# the application key (must match a key in _data/applications.yml) and the Research card it opens.
+#   lat/lon : WGS84, a point inside the study area (not a precise boundary)
+#   card    : URL of the project page the marker links to
+#   year    : when the work was done (used for the "next site" tour order)
+- name: "Mati City, Davao Oriental"
+  country: Philippines
+  lat: 6.95
+  lon: 126.22
+  app: coconut
+  year: 2017
+  what: "Sub-pixel coconut cover from Landsat 8 (MTMF), BSc thesis"
+  card: /projects/early-bsc-thesis-mtmf
+
+- name: "Bataan"
+  country: Philippines
+  lat: 14.64
+  lon: 120.48
+  app: rice
+  year: 2017
+  what: "Sentinel-1 VH rule-based rice mapping (MaPalay), two 2017 seasons"
+  card: /projects/early-mapalay-rice-mapping
+
+- name: "Calula, Ipil, Zamboanga Sibugay"
+  country: Philippines
+  lat: 7.78
+  lon: 122.59
+  app: forest
+  year: 2019
+  what: "Field-surveyed reforestation site; Sentinel-1 backscatter 2014–2018"
+  card: /projects/early-s1-forest-backscatter
+
+- name: "Basay, Negros Oriental"
+  country: Philippines
+  lat: 9.42
+  lon: 122.64
+  app: forest
+  year: 2019
+  what: "Field-surveyed reforestation site; Sentinel-1 backscatter 2014–2018"
+  card: /projects/early-s1-forest-backscatter
+
+- name: "Ubay, Bohol"
+  country: Philippines
+  lat: 10.06
+  lon: 124.47
+  app: forest
+  year: 2019
+  what: "Phil-LiDAR 2 validated forest site; Sentinel-1 backscatter 2014–2018"
+  card: /projects/early-s1-forest-backscatter
+
+- name: "Gaza Province"
+  country: Mozambique
+  lat: -23.0
+  lon: 32.7
+  app: drought
+  year: 2022
+  what: "Sentinel-1 cross-ratio vs LAI per land cover, soil moisture anomalies (TU Wien)"
+  card: /projects/msc-internship-rossihni
+
+- name: "Inhambane Province"
+  country: Mozambique
+  lat: -23.2
+  lon: 34.8
+  app: drought
+  year: 2022
+  what: "Sentinel-1 cross-ratio vs LAI per land cover, soil moisture anomalies (TU Wien)"
+  card: /projects/msc-internship-rossihni
+
+- name: "Sofala Province"
+  country: Mozambique
+  lat: -19.2
+  lon: 34.6
+  app: drought
+  year: 2022
+  what: "Same analysis, still processing when the internship ended"
+  card: /projects/msc-internship-rossihni
+
+# CHECK(Carla): point placed in southern Malawi (Michesi/Phalombe area, from the study area figure).
+# Move it to the centre of your actual study area if that's off.
+- name: "Southern Malawi"
+  country: Malawi
+  lat: -15.80
+  lon: 35.62
+  app: landslides
+  year: 2025
+  what: "Cyclone Freddy (2023) landslides: susceptibility with explainable ML (LEONA, MSF)"
+  card: /projects/xai-landslide-susceptibility
+
+- name: "Klagenfurt"
+  country: Austria
+  lat: 46.62
+  lon: 14.31
+  app: urban-heat
+  year: 2025
+  what: "Emissivity-corrected city-scale thermal mapping with a large vision model (PROMETHEUS)"
+  card: /projects/termatics
+
+- name: "Neusiedler See – Seewinkel"
+  country: Austria
+  lat: 47.78
+  lon: 16.80
+  app: heatwave
+  year: 2025
+  what: "Heatwave impacts on surface and water temperature, Landsat 8 and ECOSTRESS (HOT)"
+  card: /projects/lst-calibration
+
+- name: "Fagradalsfjall – Sundhnúkur, Reykjanes"
+  country: Iceland
+  lat: 63.89
+  lon: -22.32
+  app: lava
+  year: 2026
+  what: "Thermal evolution of the 2021–2025 lava flows; object tracking in the PhD"
+  card: /projects/lst-calibration

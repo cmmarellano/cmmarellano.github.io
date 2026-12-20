@@ -26,7 +26,13 @@
   </p>
 </div>
 
-<h2 class="mx-3 mt-4">Current and flagship work</h2>
+<h2 class="mx-3 mt-4">Applications</h2>
+<div class="mx-3">{% include research/applications.html %}</div>
+
+<h2 class="mx-3 mt-5">Study sites</h2>
+<div class="mx-3">{% include research/study-map.html %}</div>
+
+<h2 class="mx-3 mt-5">Current and flagship work</h2>
 <div class="row m-2">
   {% for project in flagships %}
     <div class="col-lg-4 col-md-6 mb-3">{% include projects/local-card.html %}</div>
