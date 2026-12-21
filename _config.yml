@@ -12,6 +12,7 @@ description         : >-
                       <br>
                       <img src="https://i.imgur.com/TcDfXzp.png" alt="sponsors" style="max-width: 100%; height: auto;"/> <br><br>
 
+url                 : "https://cmmarellano.github.io"
 baseurl             : ""                     # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : cmmarellano/cmmarellano.github.io     # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
 remote_theme        : YoussefRaafatNasry/portfolYOU@v2.3.0
@@ -21,6 +22,7 @@ open_new_tab        : false                             # Opens external URLs in
 ### Plugins ###
 plugins:
   - jemoji
+  - jekyll-sitemap        # builds /sitemap.xml for Google Search Console
 
 
 ### Navbar Settings ###
